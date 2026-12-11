@@ -1,0 +1,215 @@
+[
+ {
+  "description": "4-character TSE code, e.g. 7203 for Toyota.",
+  "key": "code",
+  "label": "Securities code",
+  "source": "edinet_code_list",
+  "unit": "text"
+ },
+ {
+  "description": "Name as filed with the FSA.",
+  "key": "name",
+  "label": "Company name (Japanese)",
+  "source": "edinet_code_list",
+  "unit": "text"
+ },
+ {
+  "description": "English name as filed with the FSA. Can be blank.",
+  "key": "name_en",
+  "label": "Company name (English)",
+  "source": "edinet_code_list",
+  "unit": "text"
+ },
+ {
+  "description": "EDINET filer industry, which follows the TSE 33-sector names (e.g. 輸送用機器 = transportation equipment).",
+  "key": "industry",
+  "label": "Industry",
+  "source": "edinet_code_list",
+  "unit": "category"
+ },
+ {
+  "description": "Month and day the fiscal year ends, e.g. '3月31日'.",
+  "key": "fiscal_year_end",
+  "label": "Fiscal year end",
+  "source": "edinet_code_list",
+  "unit": "text"
+ },
+ {
+  "description": "Net sales / revenue for the fiscal year.",
+  "history": true,
+  "key": "revenue",
+  "label": "Revenue",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Operating profit for the fiscal year (from the income statement).",
+  "history": true,
+  "key": "operating_income",
+  "label": "Operating income",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Japanese GAAP ordinary profit. Blank for IFRS and US GAAP filers.",
+  "history": true,
+  "key": "ordinary_income",
+  "label": "Ordinary income (経常利益)",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Profit attributable to owners of the parent.",
+  "history": true,
+  "key": "net_income",
+  "label": "Net income",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Total assets at fiscal year end.",
+  "history": true,
+  "key": "total_assets",
+  "label": "Total assets",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Net assets (J-GAAP) or equity attributable to owners of the parent (IFRS/US GAAP).",
+  "history": true,
+  "key": "equity",
+  "label": "Shareholders' equity",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Basic EPS for the fiscal year.",
+  "history": true,
+  "key": "eps",
+  "label": "Earnings per share",
+  "source": "edinet_annual_report",
+  "unit": "JPY/share"
+ },
+ {
+  "description": "Net assets per share at fiscal year end.",
+  "history": true,
+  "key": "bps",
+  "label": "Book value per share",
+  "source": "edinet_annual_report",
+  "unit": "JPY/share"
+ },
+ {
+  "description": "Total dividends paid per share for the fiscal year.",
+  "history": true,
+  "key": "dividend_per_share",
+  "label": "Dividend per share",
+  "source": "edinet_annual_report",
+  "unit": "JPY/share"
+ },
+ {
+  "description": "Dividends divided by net income, as reported (0.3 = 30%).",
+  "history": true,
+  "key": "payout_ratio",
+  "label": "Payout ratio",
+  "source": "edinet_annual_report",
+  "unit": "ratio"
+ },
+ {
+  "description": "Equity divided by total assets, as reported (0.5 = 50%).",
+  "history": true,
+  "key": "equity_ratio",
+  "label": "Equity ratio",
+  "source": "edinet_annual_report",
+  "unit": "ratio"
+ },
+ {
+  "description": "As reported by the company (0.12 = 12%).",
+  "history": true,
+  "key": "roe",
+  "label": "Return on equity",
+  "source": "edinet_annual_report",
+  "unit": "ratio"
+ },
+ {
+  "description": "Price/earnings the company reported using its share price on the last day of the fiscal year. Not a live valuation.",
+  "history": true,
+  "key": "pe_at_fy_end",
+  "label": "P/E at fiscal year end",
+  "source": "edinet_annual_report",
+  "unit": "times"
+ },
+ {
+  "description": "Net cash from operating activities.",
+  "history": true,
+  "key": "operating_cf",
+  "label": "Operating cash flow",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Net cash from investing activities (usually negative).",
+  "history": true,
+  "key": "investing_cf",
+  "label": "Investing cash flow",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Cash and cash equivalents at fiscal year end.",
+  "history": true,
+  "key": "cash",
+  "label": "Cash and equivalents",
+  "source": "edinet_annual_report",
+  "unit": "JPY"
+ },
+ {
+  "description": "Number of employees at fiscal year end.",
+  "history": true,
+  "key": "employees",
+  "label": "Employees",
+  "source": "edinet_annual_report",
+  "unit": "people"
+ },
+ {
+  "description": "operating_income / revenue. Computed by Tiny Investment Tools.",
+  "key": "operating_margin",
+  "label": "Operating margin",
+  "source": "derived",
+  "unit": "ratio"
+ },
+ {
+  "description": "net_income / revenue. Computed by Tiny Investment Tools.",
+  "key": "net_margin",
+  "label": "Net margin",
+  "source": "derived",
+  "unit": "ratio"
+ },
+ {
+  "description": "Revenue vs the prior fiscal year. Computed by Tiny Investment Tools.",
+  "key": "revenue_growth",
+  "label": "Revenue growth (1 year)",
+  "source": "derived",
+  "unit": "ratio"
+ },
+ {
+  "description": "Net income vs the prior fiscal year. Computed by Tiny Investment Tools.",
+  "key": "net_income_growth",
+  "label": "Net income growth (1 year)",
+  "source": "derived",
+  "unit": "ratio"
+ },
+ {
+  "description": "Compound yearly revenue growth over the 5-year summary. Computed by Tiny Investment Tools.",
+  "key": "revenue_cagr_4y",
+  "label": "Revenue growth (4-year CAGR)",
+  "source": "derived",
+  "unit": "ratio"
+ },
+ {
+  "description": "operating_cf + investing_cf. Computed by Tiny Investment Tools.",
+  "key": "free_cash_flow",
+  "label": "Free cash flow",
+  "source": "derived",
+  "unit": "JPY"
+ }
+]
