@@ -93,6 +93,32 @@ class FactsTest(unittest.TestCase):
         self.assertEqual(v["dividend_per_share"], [95.0])
         self.assertNotIn("payout_ratio", v)
 
+    def test_group_figures_beat_parent_only_figures(self):
+        # Like Toyota: parent-only sales under the J-GAAP element, group
+        # revenue under the IFRS one; employees for the group this year but
+        # only parent-only history.
+        facts = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "18", "個別"),
+            fact("jpcrp_cor:RevenueIFRSSummaryOfBusinessResults", "CurrentYearDuration", "48"),
+            fact("jpcrp_cor:RevenueIFRSSummaryOfBusinessResults", "Prior1YearDuration", "45"),
+            fact("jpcrp_cor:NumberOfEmployees", "CurrentYearInstant", "390000"),
+            fact("jpcrp_cor:NumberOfEmployees", "Prior1YearInstant_NonConsolidatedMember", "71000", "個別"),
+            fact("jpcrp_cor:NetAssetsSummaryOfBusinessResults",
+                 "CurrentYearInstant_NonConsolidatedMember", "7", "個別"),
+        ]))
+        v = edinet.extract(facts, EDINET_FIELDS)
+        self.assertEqual(v["revenue"], [48, 45])
+        self.assertEqual(v["employees"], [390000])
+        self.assertNotIn("equity", v)  # no parent-only numbers beside group ones
+
+    def test_parent_only_company_uses_parent_figures(self):
+        facts = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "18", "個別"),
+        ]))
+        self.assertEqual(edinet.extract(facts, EDINET_FIELDS)["revenue"], [18])
+
     def test_annual_report_filter(self):
         ok = {"docTypeCode": "120", "secCode": "72030", "csvFlag": "1", "withdrawalStatus": "0"}
         self.assertTrue(edinet.is_listed_annual_report(ok))

@@ -74,9 +74,11 @@ EDINET_FIELDS = [
                   "jpcrp_cor:ShareholdersEquityPerShareUSGAAPSummaryOfBusinessResults"]},
     {"key": "dividend_per_share", "label": "Dividend per share", "unit": "JPY/share",
      "description": "Total dividends paid per share for the fiscal year.",
+     "parent_ok": True,
      "elements": ["jpcrp_cor:DividendPaidPerShareSummaryOfBusinessResults"]},
     {"key": "payout_ratio", "label": "Payout ratio", "unit": "ratio",
      "description": "Dividends divided by net income, as reported (0.3 = 30%).",
+     "parent_ok": True,
      "elements": ["jpcrp_cor:PayoutRatioSummaryOfBusinessResults"]},
     {"key": "equity_ratio", "label": "Equity ratio", "unit": "ratio",
      "description": "Equity divided by total assets, as reported (0.5 = 50%).",
@@ -150,7 +152,7 @@ def catalog():
     for f in COMPANY_FIELDS:
         out.append({**f, "source": "edinet_code_list"})
     for f in EDINET_FIELDS:
-        item = {k: v for k, v in f.items() if k != "elements"}
+        item = {k: v for k, v in f.items() if k not in ("elements", "parent_ok")}
         out.append({**item, "source": "edinet_annual_report", "history": True})
     for f in DERIVED_FIELDS:
         out.append({**f, "source": "derived"})
