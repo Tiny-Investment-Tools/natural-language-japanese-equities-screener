@@ -72,6 +72,10 @@ const UNSUPPORTED = [
   [/\bdebt\b(?! ?-?free)|leverage|d\/e|debt.to.equity/, null], // handled below with equity ratio
 ];
 
+const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5 };
+// Too ambiguous to flag as "couldn't read" when they appear on their own.
+const WEAK_WORDS = new Set(["per", "pe", "margin", "profit", "earnings", "cash", "assets", "equity", "staff"]);
+
 const GT = /^(?:is |are |of |at )?(?:over|above|more than|greater than|higher than|exceeding|>)\s*/;
 const GTE = /^(?:is |are |of )?(?:at least|no less than|>=|≥|min(?:imum)?)\s*/;
 const LT = /^(?:is |are |of |at )?(?:under|below|less than|lower than|<)\s*/;
@@ -105,6 +109,7 @@ export function parseLocally(query, fields) {
   const units = Object.fromEntries(fields.map((f) => [f.key, f.unit]));
   const f = emptyFilter();
   let q = " " + query.toLowerCase().replace(/[％]/g, "%").replace(/\s+/g, " ") + " ";
+  q = q.replace(/\b(one|two|three|four|five)\b/g, (w) => String(NUMBER_WORDS[w]));
 
   const add = (field, op, value) => f.conditions.push({ field, op, value });
 
@@ -112,6 +117,22 @@ export function parseLocally(query, fields) {
   const syns = Object.entries(SYNONYMS)
     .flatMap(([field, words]) => words.map((w) => [field, w]))
     .sort((a, b) => b[1].length - a[1].length);
+
+  // Every field the query mentions, so we can say which parts we couldn't read.
+  const mentioned = new Map();
+  let masked = q;
+  for (const [field, word] of syns) {
+    let at = masked.indexOf(word);
+    while (at !== -1) {
+      const ascii = /[a-z]/.test(word[0]);
+      const ok = !ascii || (!/[a-z0-9]/.test(masked[at - 1]) && !/[a-z0-9]/.test(masked[at + word.length] || " "));
+      if (ok) {
+        if (!WEAK_WORDS.has(word) && !mentioned.has(field)) mentioned.set(field, word);
+        masked = masked.slice(0, at) + "#".repeat(word.length) + masked.slice(at + word.length);
+      }
+      at = masked.indexOf(word, at + 1);
+    }
+  }
 
   for (const [field, word] of syns) {
     let at = q.indexOf(word);
@@ -187,6 +208,9 @@ export function parseLocally(query, fields) {
 
   if (/(rising|growing|increasing|higher|raised?) dividends?|dividend (growth|increases?|hikes?)|増配/.test(q)) {
     f.trends.push({ field: "dividend_per_share", direction: "up", years: yearsNear(/dividend/) });
+  } else if (/dividends?\b[^.,]{0,25}?\b(over|for|in|during|throughout) (each of )?(the )?(past|last|previous)? ?\d+ ?(years?|yrs?)|paid dividends? (every|each) year|(\d+) (straight |consecutive )?years? of dividends?|連続配当/.test(q)
+      && !has("dividend_per_share")) {
+    f.trends.push({ field: "dividend_per_share", direction: "positive", years: yearsNear(/dividend/) });
   } else if (/pays? (a )?dividends?|dividend payers?|with dividends?|配当あり/.test(q) && !has("dividend_per_share")) {
     add("dividend_per_share", ">", 0);
   }
@@ -215,6 +239,13 @@ export function parseLocally(query, fields) {
   for (const [re, note] of UNSUPPORTED) if (note && re.test(q)) f.unsupported.push(note);
   if (/\bdebt\b|leverage|d\/e/.test(q) && !/low debt|little debt|no debt|debt-?free/.test(q)) {
     f.unsupported.push("debt figures (we use equity ratio instead)");
+  }
+
+  const used = new Set([...f.conditions.map((c) => c.field), ...f.trends.map((t) => t.field), f.sort?.field]);
+  const related = { revenue: ["revenue_growth", "revenue_cagr_4y"], net_income: ["net_income_growth"], equity: ["equity_ratio"] };
+  for (const [field, word] of mentioned) {
+    if (used.has(field) || (related[field] || []).some((r) => used.has(r))) continue;
+    f.unsupported.push(`"${word}": couldn't read this part, add it with "Add a filter"`);
   }
 
   for (const [re, sector] of SECTOR_WORDS) if (re.test(q)) f.industries.push(sector);

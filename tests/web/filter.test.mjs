@@ -83,3 +83,12 @@ test("local parser: words, sectors, trends, sort, unsupported", () => {
   assert.deepEqual(g.industries, ["銀行業"]);
   assert.equal(g.unsupported.length, 1);
 });
+
+test("local parser: dividends over N years, and unread parts are flagged", () => {
+  const f = parseLocally("profitable machinery makers with ROE over 12% and dividends over the past three years", fields);
+  assert.deepEqual(f.trends, [{ field: "dividend_per_share", direction: "positive", years: 3 }]);
+  assert.deepEqual(f.unsupported, []);
+  const g = parseLocally("high dividend companies", fields);
+  assert.equal(g.unsupported.length, 1);
+  assert.match(g.unsupported[0], /dividend/);
+});

@@ -116,3 +116,16 @@ test("no key and no binding says not configured", async () => {
   const r = await handle(req("banks"), f.env, f.ctx, f.deps);
   assert.equal(r.status, 503);
 });
+
+test("tolerates wrapped Workers AI replies and reports a reason on failure", async () => {
+  const wrapped = modelClient({ AI: { run: async () => ({ result: { content: [{ type: "text", text: JSON.stringify(answer) }] } }) } });
+  let f = fakes({ answer });
+  f.deps.client = wrapped;
+  assert.equal((await handle(req("machinery"), f.env, f.ctx, f.deps)).status, 200);
+  const odd = modelClient({ AI: { run: async () => ({ weird: true }) } });
+  f = fakes({ answer });
+  f.deps.client = odd;
+  const r = await handle(req("banks"), f.env, f.ctx, f.deps);
+  assert.equal(r.status, 502);
+  assert.match((await r.json()).detail, /no text in reply/);
+});
