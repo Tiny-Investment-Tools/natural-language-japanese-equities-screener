@@ -227,6 +227,9 @@ def _period(context):
     return None, False
 
 
+_RESULTS_TABLE = re.compile(r"(SummaryOfBusinessResults|KeyFinancialData)$")
+
+
 def extract(facts, fields):
     """Turn raw facts into {field_key: [value_this_year, prior_1, ...]}.
 
@@ -249,7 +252,14 @@ def extract(facts, fields):
         rank = 1 if (nonconsol or f["consolidated"] == "個別") else 0
         index.setdefault((f["element"], years_ago, rank), val)
 
-    has_group = any(k[2] == 0 for k in index)
+    # A company has group figures only if its group (rank 0) facts include
+    # real financial results. Parent-only filers still report share counts
+    # and audit fees with no member, which must not count as group data.
+    known = {e for field in fields if not field.get("parent_ok")
+             for e in field["elements"] + field.get("fallback", [])}
+    has_group = any(
+        k[2] == 0 and (k[0] in known or _RESULTS_TABLE.search(k[0]))
+        for k in index)
     out = {}
     for field in fields:
         # Dividends are a parent-company figure even in group reports.
