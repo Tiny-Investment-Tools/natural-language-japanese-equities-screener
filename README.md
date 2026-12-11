@@ -3,7 +3,7 @@
 Screen every company listed in Japan by typing what you want, e.g.
 "profitable machinery makers with ROE over 12% and growing revenue".
 Part of the Tiny Investment Tools 365-day challenge. It will live at
-`/terminal` on tinyinvestmenttools.xyz.
+`/japanese-stock-screener` on tinyinvestmenttools.xyz.
 
 Read [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for where every number comes
 from, how fresh it is and what we're allowed to show.
@@ -14,7 +14,7 @@ The page (`web/`):
 
 - `web/index.html` and `web/app.js` are the screener page. The site repo
   ([umbrella](https://github.com/Tiny-Investment-Tools/umbrella)) copies `web/`
-  and the public data files to `/terminal/` when it builds.
+  and the public data files to `/japanese-stock-screener/` when it builds.
 - A question becomes a **filter**, shown as chips that people can click to
   change. The format is described at the top of `web/filter.js`.
 - `web/filter.js` also does the screening, in the browser, on
