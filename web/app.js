@@ -338,14 +338,17 @@ function downloadCSV() {
   const cols = ["code", "name", "name_en", "industry", "fiscal_year_end", "period_end",
     ...numericFields(state.fields).map((f) => f.key)];
   const esc = (v) => (v === null || v === undefined ? "" : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+  // Header first so Excel and Numbers find the columns; the source credit
+  // (required by PDL1.0) goes in rows under the data.
   const lines = [
-    `# ${state.meta.credit_ja}`,
-    `# ${state.meta.credit_en} ${state.meta.licence_url || ""}`,
-    `# Built ${state.meta.built_at}. Ratios are fractions (0.12 = 12%), amounts in yen.`,
     cols.join(","),
     ...state.hits.map((r) => cols.map((c) => esc(r[c])).join(",")),
+    "",
+    esc(state.meta.credit_ja),
+    esc(`${state.meta.credit_en} ${state.meta.licence_url || ""}`.trim()),
+    esc(`Built ${state.meta.built_at}. Ratios are fractions (0.12 = 12%), amounts in yen.`),
   ];
-  const blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+  const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
   a.download = "japan-screen.csv";
