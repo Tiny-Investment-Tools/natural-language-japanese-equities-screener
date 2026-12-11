@@ -1,0 +1,22 @@
+name: Test the page and query function
+
+on:
+  pull_request:
+    paths: ["web/**", "worker/**", "tests/web/**", "data/fields.json"]
+  push:
+    branches: [main]
+    paths: ["web/**", "worker/**", "tests/web/**"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Page tests
+        run: npm test
+      - name: Query function tests (fake model, no cost)
+        working-directory: worker
+        run: npm ci && npm test

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese stock screener in plain English · Tiny Investment Tools</title>
+<meta name="description" content="Screen every company listed in Japan by typing what you want, e.g. profitable machinery makers with ROE over 12% and rising dividends. Free, from official EDINET filings.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="screener.css">
+</head>
+<body>
+<p class="crumbs"><a href="/">Tiny Investment Tools</a> › Terminal</p>
+<header>
+<h1>Japanese stock screener</h1>
+<p class="tagline">Type what you're looking for in plain English or Japanese.</p>
+</header>
+
+<form id="ask" autocomplete="off">
+  <label for="q" class="visually-hidden">What are you looking for?</label>
+  <input id="q" name="q" type="search" maxlength="300"
+    placeholder="e.g. profitable machinery makers with ROE over 12% and rising dividends">
+  <button type="submit" id="go">Screen</button>
+</form>
+<p class="small examples">Try:
+  <a href="#" data-q="profitable machinery makers with ROE over 12% and rising dividends for 3 years">rising dividends</a> ·
+  <a href="#" data-q="debt-free tech companies with revenue growth over 20% and positive free cash flow">fast growers</a> ·
+  <a href="#" data-q="banks with P/E under 10 at fiscal year end, highest dividend first">cheap banks</a> ·
+  <a href="#" data-q="ROE 15%以上、自己資本比率50%以上の小売業">日本語</a>
+</p>
+
+<p id="status" class="small" role="status" aria-live="polite">Loading company data…</p>
+
+<section id="filters" aria-label="Filters" hidden>
+  <div id="chips" class="chips"></div>
+  <p class="small chip-tools">
+    <label>Add a filter: <select id="add-field"><option value="">choose…</option></select></label>
+    <button type="button" id="clear">Clear all</button>
+    <button type="button" id="share">Copy link</button>
+  </p>
+</section>
+
+<section id="results" hidden>
+  <p id="count"></p>
+  <div class="table-wrap"><table id="table"><thead></thead><tbody></tbody></table></div>
+  <p><button type="button" id="more" hidden>Show more</button>
+     <button type="button" id="csv">Download CSV</button></p>
+</section>
+
+<footer>
+  <p id="credit-ja"></p>
+  <p id="credit-en"></p>
+  <p class="small" id="about">Figures come from each company's latest annual report (有価証券報告書).
+  Margins, growth rates and free cash flow are our own calculations. P/E is the figure the company
+  reported at its fiscal year end, not a live price. Not investment advice.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

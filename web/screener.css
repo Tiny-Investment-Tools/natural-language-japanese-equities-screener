@@ -1,0 +1,27 @@
+/* Additions to the site's plain style for the screener page. */
+body { max-width: 60em; }
+.visually-hidden { position: absolute; left: -9999px; }
+#ask { display: flex; gap: 0.5em; }
+#q { flex: 1; font: inherit; padding: 0.3em 0.4em; border: 1px solid #000; }
+.examples { margin-top: 0.4em; }
+#status.warn { color: #8a4b00; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0.8em 0 0.3em; }
+.chip {
+  display: inline-flex; align-items: center; gap: 0.3em;
+  border: 1px solid #000; border-radius: 1em; padding: 0.1em 0.3em 0.1em 0.7em;
+  font-size: 0.9em; background: #fff;
+}
+.chip.note { border-style: dashed; color: #555; padding-right: 0.7em; }
+.chip button { border: none; background: none; padding: 0 0.3em; font-size: 1em; }
+.chip button.label { text-decoration: underline dotted; padding: 0; }
+.chip input { width: 6em; font: inherit; }
+.chip select { font: inherit; }
+.chip-tools select { font: inherit; font-size: 0.95em; }
+.table-wrap { overflow-x: auto; }
+#table { font-size: 0.85em; }
+#table th { cursor: pointer; white-space: nowrap; }
+#table th.sorted::after { content: " ▾"; }
+#table th.sorted.asc::after { content: " ▴"; }
+#table td.n, #table th.n { text-align: right; white-space: nowrap; }
+#table .ja { display: block; color: #555; font-size: 0.9em; }
+footer p { margin: 0.3em 0; }

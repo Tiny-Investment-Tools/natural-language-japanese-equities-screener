@@ -1,0 +1,18 @@
+# Cloudflare Worker that turns a screening question into a filter.
+# Free plan limits: 100,000 requests and 1,000 KV writes a day.
+name = "screener-query"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Most model calls per day (Japan time). Each KV write counts one, so keep
+# this under 1,000 on the free plan. 300 calls cost about 12 US cents at most.
+DAILY_CAP = "300"
+ALLOWED_ORIGINS = "https://tinyinvestmenttools.xyz"
+
+# Create with: npx wrangler kv namespace create USAGE
+# then paste the id it prints below.
+[[kv_namespaces]]
+binding = "USAGE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
