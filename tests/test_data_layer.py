@@ -122,6 +122,9 @@ class DocumentListTest(unittest.TestCase):
         with self.assertRaisesRegex(edinet.EdinetError, "invalid subscription key"):
             self.client(body).list_documents("2026-06-20")
 
+    def test_key_is_trimmed(self):
+        self.assertEqual(edinet.Client(' "abc123"\n', min_interval=0).api_key, "abc123")
+
     def test_good_list(self):
         body = json.dumps({"metadata": {"status": "200"}, "results": [{"docID": "S1"}]}).encode()
         self.assertEqual(self.client(body).list_documents("2026-06-20"), [{"docID": "S1"}])

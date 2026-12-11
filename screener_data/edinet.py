@@ -47,6 +47,8 @@ class Client:
     `min_interval` seconds between calls and back off on 429/5xx."""
 
     def __init__(self, api_key, min_interval=1.0, retries=4, opener=None):
+        # A pasted secret often carries a stray space, newline or quotes.
+        api_key = (api_key or "").strip().strip('"\'').strip()
         if not api_key:
             raise EdinetError("EDINET_API_KEY is not set. Get a free key at "
                               "https://api.edinet-fsa.go.jp/ and add it as a secret.")
