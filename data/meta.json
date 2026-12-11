@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-12T04:51+09:00",
+ "built_at": "2026-12-12T05:22+09:00",
  "companies": 3813,
  "companies_with_fundamentals": 3774,
  "credit_en": "Source: EDINET (Financial Services Agency of Japan), PDL1.0. Processed by Tiny Investment Tools; derived fields are our own calculations.",
@@ -7,7 +7,7 @@
  "field_coverage": {
   "bps": 2995,
   "cash": 3233,
-  "dividend_per_share": 3143,
+  "dividend_per_share": 3147,
   "employees": 3278,
   "eps": 3232,
   "equity": 3234,
@@ -19,7 +19,7 @@
   "ordinary_income": 2988,
   "payout_ratio": 2968,
   "pe_at_fy_end": 2912,
-  "revenue": 3218,
+  "revenue": 3227,
   "roe": 3085,
   "total_assets": 3234
  },

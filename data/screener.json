@@ -546,7 +546,7 @@
    1181000000,
    2989000000
   ],
-  "net_margin": null,
+  "net_margin": 0.0782,
   "operating_cf": 4534000000,
   "operating_cf_history": [
    4534000000,
@@ -560,7 +560,7 @@
    4319000000,
    2419000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.1141,
   "payout_ratio": 0.585,
   "payout_ratio_history": [
    0.585,
@@ -578,8 +578,13 @@
    15.2
   ],
   "period_end": "2026-03-31",
+  "revenue": 37845000000,
   "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue_growth": 0.02,
+  "revenue_history": [
+   37845000000,
+   37102000000
+  ],
   "roe": 0.218,
   "roe_history": [
    0.218,
@@ -58375,6 +58380,13 @@
    2209720000
   ],
   "code": "2778",
+  "dividend_per_share": 55000.0,
+  "dividend_per_share_history": [
+   55000.0,
+   55000.0,
+   55000.0,
+   55000.0
+  ],
   "doc_id": "S100Y39Y",
   "employees": 118,
   "employees_history": [
@@ -83583,6 +83595,14 @@
    1486536000
   ],
   "code": "3175",
+  "dividend_per_share": 109251.13,
+  "dividend_per_share_history": [
+   109251.13,
+   null,
+   79812.61,
+   11073.25,
+   50410.96
+  ],
   "doc_id": "S100YLZQ",
   "employees": 735,
   "employees_history": [
@@ -86162,6 +86182,14 @@
    2608000000
   ],
   "code": "319A",
+  "dividend_per_share": null,
+  "dividend_per_share_history": [
+   null,
+   0.05,
+   0.2,
+   0.2,
+   5041.08
+  ],
   "doc_id": "S100XV9V",
   "employees": 1208,
   "employees_history": [
@@ -203373,7 +203401,7 @@
    102624000000,
    36930000000
   ],
-  "net_margin": null,
+  "net_margin": 0.1183,
   "operating_cf": 107544000000,
   "operating_cf_history": [
    107544000000,
@@ -203386,7 +203414,7 @@
    174967000000,
    112484000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.1978,
   "payout_ratio": 0.43,
   "payout_ratio_history": [
    0.43,
@@ -203401,8 +203429,15 @@
    12.1
   ],
   "period_end": "2026-03-31",
+  "revenue": 884638000000,
   "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue_growth": 0.2374,
+  "revenue_history": [
+   884638000000,
+   714940000000,
+   1512345000000,
+   1638484000000
+  ],
   "roe": 0.156,
   "roe_history": [
    0.156,
@@ -211806,6 +211841,10 @@
    4241998000
   ],
   "code": "5255",
+  "dividend_per_share": 2.63,
+  "dividend_per_share_history": [
+   2.63
+  ],
   "doc_id": "S100XVZN",
   "employees": 847,
   "employees_history": [
@@ -283218,6 +283257,11 @@
    1476761000
   ],
   "code": "6562",
+  "dividend_per_share": 12.0,
+  "dividend_per_share_history": [
+   12.0,
+   5.06
+  ],
   "doc_id": "S100YNBB",
   "employees": 816,
   "employees_history": [
@@ -296081,7 +296125,7 @@
    1005277000000,
    882178000000
   ],
-  "net_margin": null,
+  "net_margin": -0.0262,
   "operating_cf": 1945617000000,
   "operating_cf_history": [
    1945617000000,
@@ -296095,7 +296139,7 @@
    1447507000000,
    1276635000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.116,
   "payout_ratio": 0.323,
   "payout_ratio_history": [
    0.323,
@@ -296113,8 +296157,16 @@
    17.9
   ],
   "period_end": "2026-03-31",
-  "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue": 12479620000000,
+  "revenue_cagr_4y": 0.059,
+  "revenue_growth": 0.037,
+  "revenue_history": [
+   12479620000000,
+   12034917000000,
+   11260037000000,
+   10974373000000,
+   9921513000000
+  ],
   "roe": null,
   "roe_history": [
    null,
@@ -324754,7 +324806,7 @@
    5734000000,
    3562000000
   ],
-  "net_margin": null,
+  "net_margin": 0.2338,
   "operating_cf": 8820000000,
   "operating_cf_history": [
    8820000000,
@@ -324771,8 +324823,15 @@
    22.74
   ],
   "period_end": "2026-03-31",
+  "revenue": 34388000000,
   "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue_growth": 0.1432,
+  "revenue_history": [
+   34388000000,
+   30081000000,
+   24698000000,
+   20732000000
+  ],
   "roe": 0.086,
   "roe_history": [
    0.086,
@@ -328012,7 +328071,7 @@
    2451318000000,
    2850110000000
   ],
-  "net_margin": null,
+  "net_margin": 0.0759,
   "operating_cf": 5472920000000,
   "operating_cf_history": [
    5472920000000,
@@ -328026,7 +328085,7 @@
    3766216000000,
    4795586000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.0743,
   "payout_ratio": 0.364,
   "payout_ratio_history": [
    0.364,
@@ -328044,8 +328103,16 @@
    10.8
   ],
   "period_end": "2026-03-31",
-  "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue": 50684952000000,
+  "revenue_cagr_4y": 0.1273,
+  "revenue_growth": 0.0551,
+  "revenue_history": [
+   50684952000000,
+   48036704000000,
+   45095325000000,
+   37154298000000,
+   31379507000000
+  ],
   "roe": 0.101,
   "roe_history": [
    0.101,
@@ -339423,7 +339490,7 @@
   "net_income_history": [
    804075000
   ],
-  "net_margin": null,
+  "net_margin": 0.0742,
   "operating_cf": 1041624000,
   "operating_cf_history": [
    1041624000
@@ -339432,7 +339499,7 @@
   "operating_income_history": [
    1049296000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.0969,
   "ordinary_income": 1138892000,
   "ordinary_income_history": [
    1138892000
@@ -339450,8 +339517,12 @@
    9.7
   ],
   "period_end": "2026-03-31",
+  "revenue": 10832411000,
   "revenue_cagr_4y": null,
   "revenue_growth": null,
+  "revenue_history": [
+   10832411000
+  ],
   "roe": 0.094,
   "roe_history": [
    0.094
@@ -383680,7 +383751,7 @@
    25392000000,
    11499000000
   ],
-  "net_margin": null,
+  "net_margin": 0.0078,
   "operating_cf": 24554000000,
   "operating_cf_history": [
    24554000000,
@@ -383694,7 +383765,7 @@
    10848000000,
    15071000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.0179,
   "ordinary_income": 10887000000,
   "ordinary_income_history": [
    10887000000,
@@ -383720,8 +383791,16 @@
    4.6
   ],
   "period_end": "2026-03-31",
-  "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue": 606779000000,
+  "revenue_cagr_4y": 0.0808,
+  "revenue_growth": 0.0942,
+  "revenue_history": [
+   606779000000,
+   554524000000,
+   534230000000,
+   545279000000,
+   444757000000
+  ],
   "roe": 0.036,
   "roe_history": [
    0.036,
@@ -399041,7 +399120,7 @@
    21473000000,
    17791000000
   ],
-  "net_margin": null,
+  "net_margin": 0.1029,
   "operating_cf": -45960000000,
   "operating_cf_history": [
    -45960000000,
@@ -399055,7 +399134,7 @@
    50211000000,
    44515000000
   ],
-  "operating_margin": null,
+  "operating_margin": 0.1814,
   "ordinary_income": 42650000000,
   "ordinary_income_history": [
    42650000000,
@@ -399081,8 +399160,16 @@
    26.2
   ],
   "period_end": "2026-03-31",
-  "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue": 276862000000,
+  "revenue_cagr_4y": 0.0724,
+  "revenue_growth": 0.0883,
+  "revenue_history": [
+   276862000000,
+   254392000000,
+   235227000000,
+   217854000000,
+   209323000000
+  ],
   "roe": 0.116,
   "roe_history": [
    0.116,
@@ -446899,10 +446986,15 @@
    -3903000,
    -2631000
   ],
-  "operating_margin": null,
+  "operating_margin": -3.8227,
   "period_end": "2025-12-31",
+  "revenue": 1021000,
   "revenue_cagr_4y": null,
-  "revenue_growth": null
+  "revenue_growth": -0.4396,
+  "revenue_history": [
+   1021000,
+   1822000
+  ]
  },
  {
   "bps": 7192.17,
