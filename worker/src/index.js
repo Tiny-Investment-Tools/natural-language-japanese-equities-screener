@@ -1,0 +1,105 @@
+// A small Cloudflare Worker: POST {"query": "..."} and get {"filter": {...}}.
+// It keeps the Anthropic API key off the browser, reuses answers to repeated
+// questions, and stops calling the model after DAILY_CAP calls a day.
+
+import Anthropic from "@anthropic-ai/sdk";
+import fields from "../../data/fields.json" with { type: "json" };
+import { jsonSchema, cleanFilter } from "../../web/filter.js";
+import { systemPrompt, PROMPT_VERSION } from "./prompt.js";
+
+export const MODEL = "claude-haiku-5-5";
+const MAX_QUERY = 300;
+const CACHE_SECONDS = 7 * 24 * 3600;
+const SYSTEM = systemPrompt(fields);
+const SCHEMA = jsonSchema(fields);
+
+export function normalise(query) {
+  return query.normalize("NFKC").toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function corsHeaders(request, env) {
+  const origin = request.headers.get("origin") || "";
+  const allowed = (env.ALLOWED_ORIGINS || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const ok = allowed.includes(origin) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+  return {
+    "access-control-allow-origin": ok ? origin : allowed[0] || "null",
+    "access-control-allow-methods": "POST, OPTIONS",
+    "access-control-allow-headers": "content-type",
+    "vary": "origin",
+  };
+}
+
+function reply(body, status, cors, extra = {}) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "content-type": "application/json", ...cors, ...extra },
+  });
+}
+
+// Japan's date, so the daily cap resets at midnight JST.
+export function today(now = Date.now()) {
+  return new Date(now + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+export async function askModel(client, query) {
+  const msg = await client.messages.create({
+    model: MODEL,
+    max_tokens: 4000,
+    system: SYSTEM,
+    output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
+    messages: [{ role: "user", content: query }],
+  });
+  if (msg.stop_reason !== "end_turn") throw new Error("model stopped: " + msg.stop_reason);
+  const text = msg.content.find((b) => b.type === "text")?.text;
+  return cleanFilter(JSON.parse(text), fields);
+}
+
+export async function handle(request, env, ctx, deps = {}) {
+  const cors = corsHeaders(request, env);
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  const url = new URL(request.url);
+  if (request.method !== "POST" || url.pathname !== "/parse") return reply({ error: "not_found" }, 404, cors);
+
+  let query;
+  try {
+    query = (await request.json()).query;
+  } catch {
+    return reply({ error: "bad_request" }, 400, cors);
+  }
+  if (typeof query !== "string" || !query.trim()) return reply({ error: "bad_request" }, 400, cors);
+  if (query.length > MAX_QUERY) return reply({ error: "too_long" }, 400, cors);
+
+  // 1. Same question asked before? Free answer from the cache.
+  const cache = deps.cache ?? caches.default;
+  const key = new Request(`https://cache.screener/parse/v${PROMPT_VERSION}?q=${encodeURIComponent(normalise(query))}`);
+  const hit = await cache.match(key);
+  if (hit) {
+    const body = await hit.json();
+    return reply({ ...body, cached: true }, 200, cors);
+  }
+
+  // 2. Daily cap, so a busy day (or abuse) can't run up the bill.
+  const cap = parseInt(env.DAILY_CAP || "300", 10);
+  const dayKey = "calls:" + today();
+  const used = parseInt((await env.USAGE.get(dayKey)) || "0", 10);
+  if (used >= cap) return reply({ error: "daily_cap" }, 429, cors);
+  await env.USAGE.put(dayKey, String(used + 1), { expirationTtl: 3 * 24 * 3600 });
+
+  // 3. Ask Claude Haiku 5.5.
+  let filter;
+  try {
+    const client = deps.client ?? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 15000 });
+    filter = await askModel(client, query);
+  } catch (err) {
+    console.error("model call failed", err?.status, err?.message);
+    return reply({ error: "model_error" }, 502, cors);
+  }
+
+  const body = { filter, model: MODEL };
+  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(body), {
+    headers: { "content-type": "application/json", "cache-control": `public, max-age=${CACHE_SECONDS}` },
+  })));
+  return reply({ ...body, cached: false }, 200, cors);
+}
+
+export default { fetch: (request, env, ctx) => handle(request, env, ctx) };
