@@ -51,8 +51,13 @@ export async function askModel(client, query) {
     output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
     messages: [{ role: "user", content: query }],
   });
-  if (msg.stop_reason !== "end_turn") throw new Error("model stopped: " + msg.stop_reason);
-  const text = msg.content.find((b) => b.type === "text")?.text || "";
+  // Workers AI may wrap the reply or return it in a slightly different shape.
+  const m = msg?.result?.content ? msg.result : msg;
+  if (m?.stop_reason && m.stop_reason !== "end_turn") throw new Error("model stopped: " + m.stop_reason);
+  const text = Array.isArray(m?.content)
+    ? m.content.find((b) => b.type === "text")?.text || ""
+    : typeof m?.response === "string" ? m.response : "";
+  if (!text) throw new Error("no text in reply: " + JSON.stringify(msg).slice(0, 300));
   // Strip a ```json fence, in case a route ignores the JSON format setting.
   const json = text.replace(/^\s*```(?:json)?\s*/i, "").replace(/\s*```\s*$/, "");
   return cleanFilter(JSON.parse(json), fields);
@@ -114,7 +119,8 @@ export async function handle(request, env, ctx, deps = {}) {
     filter = await askModel(client, query);
   } catch (err) {
     console.error("model call failed", err?.status, err?.message);
-    return reply({ error: "model_error" }, 502, cors);
+    // A short reason helps diagnose from the browser; it never holds secrets.
+    return reply({ error: "model_error", detail: String(err?.message || err).slice(0, 200) }, 502, cors);
   }
 
   const body = { filter, model: MODEL };

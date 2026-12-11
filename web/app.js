@@ -104,7 +104,7 @@ async function readQuery(query) {
       if (r.ok && body.filter) return { filter: cleanFilter(body.filter, state.fields), how: "ai" };
       const why = body.error === "daily_cap" ? "The AI reader is resting for today (daily limit reached)"
         : body.error === "too_long" ? "That was too long for the AI reader"
-        : "The AI reader is unavailable right now";
+        : "The AI reader is unavailable right now" + (body.detail ? ` (${String(body.detail).slice(0, 80)})` : "");
       return { filter: parseLocally(query, state.fields), how: "local", why };
     } catch {
       return { filter: parseLocally(query, state.fields), how: "local", why: "The AI reader didn't answer in time" };
