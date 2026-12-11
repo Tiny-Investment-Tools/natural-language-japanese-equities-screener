@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(HERE, "data")
 BACKFILL_DAYS = 400
 # Bump when the parser changes, so filings already read are read again.
-EXTRACT_VERSION = 3
+EXTRACT_VERSION = 4
 JST = dt.timezone(dt.timedelta(hours=9))
 
 ATTRIBUTION = {
