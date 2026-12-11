@@ -265,36 +265,44 @@ def extract(facts, fields):
         # Dividends are a parent-company figure even in group reports.
         ranks = (0, 1) if field.get("parent_ok") or not has_group else (0,)
         for rank in ranks:
-            series = _first_series(index, field["elements"], rank)
-            if series is None and field.get("pattern"):
-                # Companies with their own labels (e.g. Toyota's IFRS revenue)
-                # use element names not in the standard list. Match by name,
-                # ignoring the prefix, and take the one with most years.
-                pat = re.compile(field["pattern"])
-                found = sorted({k[0] for k in index if k[2] == rank
-                                and pat.search(k[0].rsplit(":", 1)[-1])})
-                best = None
-                for element in found:
-                    cand = _first_series(index, [element], rank)
-                    if cand and (best is None or
-                                 sum(v is not None for v in cand) > sum(v is not None for v in best)):
-                        best = cand
-                series = best
-            if series is None and field.get("fallback"):
-                # Last resort: the financial statements themselves, which
-                # carry only this year and last year.
-                series = _first_series(index, field["fallback"], rank)
+            series = _best_series(index, _candidates(index, field, rank), rank)
             if series is not None:
                 out[field["key"]] = series
                 break
     return out
 
 
-def _first_series(index, elements, rank):
-    for element in elements:
+def _candidates(index, field, rank):
+    """Element IDs that may hold this field, best first: the standard list,
+    then company-specific labels matched by name (e.g. Toyota's IFRS
+    revenue), then the financial statements themselves."""
+    names = [e for e in field["elements"]]
+    if field.get("pattern"):
+        pat = re.compile(field["pattern"])
+        found = {k[0] for k in index if k[2] == rank
+                 and pat.search(k[0].rsplit(":", 1)[-1])}
+        # Most years first, so a full five-year label beats a stray one.
+        names += sorted(found - set(names), key=lambda e: (
+            -sum((e, y, rank) in index for y in range(5)), e))
+    names += [e for e in field.get("fallback", []) if e not in names]
+    return names
+
+
+def _best_series(index, elements, rank):
+    """Build one five-year series. Elements that have this year's figure
+    come first, so a company that moved from Japanese GAAP to IFRS shows
+    its new IFRS figures for recent years and its older Japanese GAAP
+    figures for the years before."""
+    rows = []
+    for order, element in enumerate(elements):
         series = [index.get((element, y, rank)) for y in range(5)]
         if any(v is not None for v in series):
-            while series and series[-1] is None:
-                series.pop()
-            return series
-    return None
+            rows.append((series[0] is None, order, series))
+    if not rows:
+        return None
+    rows.sort(key=lambda r: (r[0], r[1]))
+    merged = [next((r[2][y] for r in rows if r[2][y] is not None), None)
+              for y in range(5)]
+    while merged and merged[-1] is None:
+        merged.pop()
+    return merged

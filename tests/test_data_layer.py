@@ -168,6 +168,17 @@ class FactsTest(unittest.TestCase):
         self.assertEqual(got["revenue"], [18])
         self.assertEqual(got["net_income"], [2])
 
+    def test_switch_from_japanese_gaap_to_ifrs(self):
+        # INPEX moved to IFRS: the recent years sit under IFRS labels and the
+        # older years under Japanese GAAP ones. Show both, newest first.
+        facts = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults", "Prior2YearDuration", "80", "その他"),
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults", "Prior3YearDuration", "70", "その他"),
+            fact("jpcrp_cor:RevenueIFRSSummaryOfBusinessResults", "CurrentYearDuration", "100", "その他"),
+            fact("jpcrp_cor:RevenueIFRSSummaryOfBusinessResults", "Prior1YearDuration", "90", "その他"),
+        ]))
+        self.assertEqual(edinet.extract(facts, EDINET_FIELDS)["revenue"], [100, 90, 80, 70])
+
     def test_annual_report_filter(self):
         ok = {"docTypeCode": "120", "secCode": "72030", "csvFlag": "1", "withdrawalStatus": "0"}
         self.assertTrue(edinet.is_listed_annual_report(ok))
