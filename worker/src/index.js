@@ -8,6 +8,8 @@ import { jsonSchema, cleanFilter } from "../../web/filter.js";
 import { systemPrompt, PROMPT_VERSION } from "./prompt.js";
 
 export const MODEL = "claude-haiku-5-5";
+// The same model through Cloudflare Workers AI (no Anthropic account needed).
+export const CF_MODEL = "anthropic/claude-haiku-5.5";
 const MAX_QUERY = 300;
 const CACHE_SECONDS = 7 * 24 * 3600;
 const SYSTEM = systemPrompt(fields);
@@ -50,8 +52,27 @@ export async function askModel(client, query) {
     messages: [{ role: "user", content: query }],
   });
   if (msg.stop_reason !== "end_turn") throw new Error("model stopped: " + msg.stop_reason);
-  const text = msg.content.find((b) => b.type === "text")?.text;
-  return cleanFilter(JSON.parse(text), fields);
+  const text = msg.content.find((b) => b.type === "text")?.text || "";
+  // Strip a ```json fence, in case a route ignores the JSON format setting.
+  const json = text.replace(/^\s*```(?:json)?\s*/i, "").replace(/\s*```\s*$/, "");
+  return cleanFilter(JSON.parse(json), fields);
+}
+
+// Two ways to reach Haiku 5.5: your own Anthropic API key (ANTHROPIC_API_KEY
+// secret), or Cloudflare Workers AI through the AI binding in wrangler.toml,
+// billed by Cloudflare. The key wins if both are set.
+export function modelClient(env) {
+  if (env.ANTHROPIC_API_KEY) {
+    return new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 15000 });
+  }
+  if (env.AI) {
+    return {
+      messages: {
+        create: async ({ model, ...params }) => env.AI.run(CF_MODEL, params),
+      },
+    };
+  }
+  return null;
 }
 
 export async function handle(request, env, ctx, deps = {}) {
@@ -88,7 +109,8 @@ export async function handle(request, env, ctx, deps = {}) {
   // 3. Ask Claude Haiku 5.5.
   let filter;
   try {
-    const client = deps.client ?? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 15000 });
+    const client = deps.client ?? modelClient(env);
+    if (!client) return reply({ error: "not_configured" }, 503, cors);
     filter = await askModel(client, query);
   } catch (err) {
     console.error("model call failed", err?.status, err?.message);

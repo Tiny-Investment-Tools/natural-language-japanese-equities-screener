@@ -11,6 +11,12 @@ compatibility_flags = ["nodejs_compat"]
 DAILY_CAP = "300"
 ALLOWED_ORIGINS = "https://tinyinvestmenttools.xyz"
 
+# Option A: Haiku 5.5 through Cloudflare Workers AI, billed by Cloudflare.
+# Needs no API token or Anthropic account. Remove these two lines if you use
+# your own Anthropic API key instead (option B in README.md).
+[ai]
+binding = "AI"
+
 # Create with: npx wrangler kv namespace create USAGE
 # then paste the id it prints below.
 [[kv_namespaces]]
