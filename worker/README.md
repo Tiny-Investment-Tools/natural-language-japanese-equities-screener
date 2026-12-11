@@ -19,16 +19,25 @@ Until this is deployed, the page works without it using the rule-based reader.
 
 ## Deploy (about 10 minutes, once)
 
-You need two free accounts: Cloudflare, and an Anthropic API account
-(console.anthropic.com, with a few dollars of prepaid credit). In the
-Anthropic console, set a monthly spend limit (e.g. $5) as a second safety net.
+There are two ways to pay for Haiku 5.5. The code handles both.
+
+- **A. Through Cloudflare (Workers AI).** Only a Cloudflare account. The
+  `[ai]` binding in `wrangler.toml` lets the function call
+  `anthropic/claude-haiku-5.5` directly, so **no API token is needed**: don't
+  create a "Workers AI API Token" (that is only for calling from outside
+  Cloudflare). Cloudflare bills the usage; check its billing page for whether
+  this model needs Workers Paid or credits on your account.
+- **B. Your own Anthropic API key.** An account at console.anthropic.com with a
+  few dollars of prepaid credit, no monthly fee. Set a monthly spend limit there
+  (e.g. $5) as a second safety net. Delete the `[ai]` lines from
+  `wrangler.toml`. If both are set up, the key is used.
 
 ```
 cd worker
 npm install
 npx wrangler login                      # opens Cloudflare in your browser
 npx wrangler kv namespace create USAGE  # paste the printed id into wrangler.toml
-npx wrangler secret put ANTHROPIC_API_KEY
+npx wrangler secret put ANTHROPIC_API_KEY   # option B only
 npx wrangler deploy
 ```
 

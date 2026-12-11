@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { handle, normalise, today, MODEL } from "../src/index.js";
+import { handle, normalise, today, MODEL, CF_MODEL, modelClient } from "../src/index.js";
 
 function fakes({ answer, used = 0, fail = false } = {}) {
   const store = new Map();
@@ -90,4 +90,29 @@ test("foreign origins are not echoed back", async () => {
 
 test("normalise", () => {
   assert.equal(normalise("  ＲＯＥ  Over\t12％ "), "roe over 12%");
+});
+
+test("Workers AI binding is used when there's no Anthropic key, and code fences are tolerated", async () => {
+  const seen = [];
+  const env = { AI: { run: async (model, params) => {
+    seen.push([model, params]);
+    return { stop_reason: "end_turn", content: [{ type: "text", text: "```json\n" + JSON.stringify(answer) + "\n```" }] };
+  } } };
+  const client = modelClient(env);
+  const f = fakes({ answer });
+  f.deps.client = client;
+  const r = await handle(req("machinery"), f.env, f.ctx, f.deps);
+  assert.equal(r.status, 200);
+  assert.deepEqual((await r.json()).filter.industries, ["機械"]);
+  assert.equal(seen[0][0], CF_MODEL);
+  assert.equal(seen[0][1].model, undefined);
+  assert.ok(seen[0][1].output_config.format);
+});
+
+test("no key and no binding says not configured", async () => {
+  assert.equal(modelClient({}), null);
+  const f = fakes({ answer });
+  delete f.deps.client;
+  const r = await handle(req("banks"), f.env, f.ctx, f.deps);
+  assert.equal(r.status, 503);
 });
