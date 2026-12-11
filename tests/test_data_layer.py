@@ -128,6 +128,24 @@ class FactsTest(unittest.TestCase):
         self.assertEqual(v["bps"], [1815.72])
         self.assertNotIn("eps", v)  # diluted EPS is not basic EPS
 
+    def test_key_financial_data_and_statement_fallback(self):
+        # Real element names from Toyota's and Sony's FY2026 reports.
+        toyota = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp030000-asr_E02144-000:OperatingRevenuesIFRSKeyFinancialData",
+                 "CurrentYearDuration", "50684952000000", "その他"),
+            fact("jpcrp030000-asr_E02144-000:OperatingRevenuesIFRSKeyFinancialData",
+                 "Prior1YearDuration", "48036704000000", "その他"),
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "18259979000000", "その他"),
+        ]))
+        self.assertEqual(edinet.extract(toyota, EDINET_FIELDS)["revenue"],
+                         [50684952000000, 48036704000000])
+        other = edinet.read_facts(xbrl_csv_zip([
+            fact("jpigp_cor:NetSalesIFRS", "CurrentYearDuration", "12479620000000", "その他"),
+            fact("jpigp_cor:NetSalesIFRS", "CurrentYearDuration_MusicReportableSegmentMember", "1", "その他"),
+        ]))
+        self.assertEqual(edinet.extract(other, EDINET_FIELDS)["revenue"], [12479620000000])
+
     def test_parent_only_company_uses_parent_figures(self):
         facts = edinet.read_facts(xbrl_csv_zip([
             fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
