@@ -16,6 +16,7 @@ import datetime as dt
 import json
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 from . import edinet
 from .fields import EDINET_FIELDS, catalog
@@ -24,7 +25,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(HERE, "data")
 BACKFILL_DAYS = 400
 # Bump when the parser changes, so filings already read are read again.
-EXTRACT_VERSION = 2
+EXTRACT_VERSION = 3
 JST = dt.timezone(dt.timedelta(hours=9))
 
 ATTRIBUTION = {
@@ -74,21 +75,34 @@ def cmd_companies(_args):
     print(f"companies.json: {len(companies)} listed companies")
 
 
+def _read(client, doc):
+    """Download one filing and pull out the fields. Runs in a worker thread."""
+    try:
+        facts = edinet.read_facts(client.fetch_csv_zip(doc["docID"]))
+    except edinet.EdinetError as err:
+        return doc, None, str(err)
+    return doc, edinet.extract(facts, EDINET_FIELDS), None
+
+
 def cmd_filings(args):
     client = edinet.Client(os.environ.get("EDINET_API_KEY", ""), min_interval=args.interval)
     state = load("state.json", {})
     funds = load("fundamentals.json", {})
     last = state.get("last_complete_date")
+    if state.get("v") != EXTRACT_VERSION:
+        last = None  # the parser changed: read every filing again
     start = (dt.date.fromisoformat(last) + dt.timedelta(days=1)) if last \
         else today_jst() - dt.timedelta(days=BACKFILL_DAYS)
     end = today_jst()
     downloads = seen = 0
+    pool = ThreadPoolExecutor(max_workers=max(1, args.workers))
     day = start
     while day <= end:
         iso = day.isoformat()
         listed = client.list_documents(iso)
         seen += len(listed)
         docs = [d for d in listed if edinet.is_listed_annual_report(d)]
+        todo = []
         for doc in docs:
             code = edinet.sec_code(doc["secCode"])
             have = funds.get(code)
@@ -97,29 +111,34 @@ def cmd_filings(args):
             if have and have.get("doc_id") == doc["docID"] \
                     and have.get("v") == EXTRACT_VERSION:
                 continue
-            if downloads >= args.max_docs:
-                save("fundamentals.json", funds)
-                save("state.json", state)
-                print(f"Stopped at {iso} after {downloads} downloads (--max-docs). "
-                      "The next run continues from here.")
-                return
-            try:
-                facts = edinet.read_facts(client.fetch_csv_zip(doc["docID"]))
-            except edinet.EdinetError as err:
+            todo.append(doc)
+        if downloads + len(todo) > args.max_docs:
+            save("fundamentals.json", funds)
+            save("state.json", state)
+            print(f"Stopped at {iso} after {downloads} downloads (--max-docs). "
+                  "The next run continues from here.")
+            return
+        for doc, values, err in pool.map(lambda d: _read(client, d), todo):
+            code = edinet.sec_code(doc["secCode"])
+            if err:
                 print(f"  skip {code} {doc['docID']}: {err}")
                 continue
             downloads += 1
+            have = funds.get(code)
+            if have and have.get("period_end", "") > (doc.get("periodEnd") or ""):
+                continue  # a newer year arrived earlier the same day
             funds[code] = {
                 "doc_id": doc["docID"],
                 "v": EXTRACT_VERSION,
                 "edinet_code": doc.get("edinetCode"),
                 "period_end": doc.get("periodEnd"),
                 "submitted": doc.get("submitDateTime"),
-                "values": edinet.extract(facts, EDINET_FIELDS),
+                "values": values,
             }
         # Today's list can still grow, so only mark finished days as done.
         if day < end:
             state["last_complete_date"] = iso
+            state["v"] = EXTRACT_VERSION
         if docs:
             print(f"{iso}: {len(docs)} annual report(s)")
         day += dt.timedelta(days=1)
@@ -199,6 +218,8 @@ def main(argv=None):
     p.add_argument("command", choices=["update", "companies", "filings", "publish"])
     p.add_argument("--max-docs", type=int, default=4000,
                    help="most filings to download in one run (default 4000)")
+    p.add_argument("--workers", type=int, default=4,
+                   help="filings downloaded at the same time (default 4)")
     p.add_argument("--interval", type=float, default=1.0,
                    help="seconds between EDINET calls (default 1)")
     args = p.parse_args(argv)

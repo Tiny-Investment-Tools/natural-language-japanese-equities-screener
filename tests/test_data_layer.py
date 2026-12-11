@@ -112,6 +112,22 @@ class FactsTest(unittest.TestCase):
         self.assertEqual(v["employees"], [390000])
         self.assertNotIn("equity", v)  # no parent-only numbers beside group ones
 
+    def test_company_specific_labels_are_matched_by_name(self):
+        facts = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp030000-asr_E02144-000:SalesRevenuesIFRSSummaryOfBusinessResults",
+                 "CurrentYearDuration", "48"),
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "18", "個別"),
+            fact("jpcrp030000-asr_E02144-000:EquityAttributableToOwnersOfParentPerShareIFRSSummaryOfBusinessResults",
+                 "CurrentYearInstant", "1815.72"),
+            fact("jpcrp_cor:DilutedEarningsPerShareIFRSSummaryOfBusinessResults",
+                 "CurrentYearDuration", "250"),
+        ]))
+        v = edinet.extract(facts, EDINET_FIELDS)
+        self.assertEqual(v["revenue"], [48])
+        self.assertEqual(v["bps"], [1815.72])
+        self.assertNotIn("eps", v)  # diluted EPS is not basic EPS
+
     def test_parent_only_company_uses_parent_figures(self):
         facts = edinet.read_facts(xbrl_csv_zip([
             fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",

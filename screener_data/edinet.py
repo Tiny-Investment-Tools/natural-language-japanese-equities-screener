@@ -22,6 +22,8 @@ Uses only the Python standard library.
 import csv
 import io
 import json
+import re
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -56,16 +58,19 @@ class Client:
         self.min_interval = min_interval
         self.retries = retries
         self._last = 0.0
+        self._lock = threading.Lock()
         self._open = opener or urllib.request.urlopen
 
     def _get(self, url, params):
         params = {**params, "Subscription-Key": self.api_key}
         full = url + "?" + urllib.parse.urlencode(params)
         for attempt in range(self.retries + 1):
-            wait = self.min_interval - (time.monotonic() - self._last)
-            if wait > 0:
-                time.sleep(wait)
-            self._last = time.monotonic()
+            # Calls may come from several threads; space their starts.
+            with self._lock:
+                wait = self.min_interval - (time.monotonic() - self._last)
+                if wait > 0:
+                    time.sleep(wait)
+                self._last = time.monotonic()
             req = urllib.request.Request(full, headers={"User-Agent": USER_AGENT})
             try:
                 with self._open(req, timeout=60) as resp:
@@ -250,13 +255,32 @@ def extract(facts, fields):
         # Dividends are a parent-company figure even in group reports.
         ranks = (0, 1) if field.get("parent_ok") or not has_group else (0,)
         for rank in ranks:
-            for element in field["elements"]:
-                series = [index.get((element, y, rank)) for y in range(5)]
-                if any(v is not None for v in series):
-                    while series and series[-1] is None:
-                        series.pop()
-                    out[field["key"]] = series
-                    break
-            if field["key"] in out:
+            series = _first_series(index, field["elements"], rank)
+            if series is None and field.get("pattern"):
+                # Companies with their own labels (e.g. Toyota's IFRS revenue)
+                # use element names not in the standard list. Match by name,
+                # ignoring the prefix, and take the one with most years.
+                pat = re.compile(field["pattern"])
+                found = sorted({k[0] for k in index if k[2] == rank
+                                and pat.search(k[0].rsplit(":", 1)[-1])})
+                best = None
+                for element in found:
+                    cand = _first_series(index, [element], rank)
+                    if cand and (best is None or
+                                 sum(v is not None for v in cand) > sum(v is not None for v in best)):
+                        best = cand
+                series = best
+            if series is not None:
+                out[field["key"]] = series
                 break
     return out
+
+
+def _first_series(index, elements, rank):
+    for element in elements:
+        series = [index.get((element, y, rank)) for y in range(5)]
+        if any(v is not None for v in series):
+            while series and series[-1] is None:
+                series.pop()
+            return series
+    return None
