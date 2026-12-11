@@ -80,11 +80,13 @@ def cmd_filings(args):
     start = (dt.date.fromisoformat(last) + dt.timedelta(days=1)) if last \
         else today_jst() - dt.timedelta(days=BACKFILL_DAYS)
     end = today_jst()
-    downloads = 0
+    downloads = seen = 0
     day = start
     while day <= end:
         iso = day.isoformat()
-        docs = [d for d in client.list_documents(iso) if edinet.is_listed_annual_report(d)]
+        listed = client.list_documents(iso)
+        seen += len(listed)
+        docs = [d for d in listed if edinet.is_listed_annual_report(d)]
         for doc in docs:
             code = edinet.sec_code(doc["secCode"])
             have = funds.get(code)
@@ -94,6 +96,7 @@ def cmd_filings(args):
                 continue
             if downloads >= args.max_docs:
                 save("fundamentals.json", funds)
+                save("state.json", state)
                 print(f"Stopped at {iso} after {downloads} downloads (--max-docs). "
                       "The next run continues from here.")
                 return
@@ -113,12 +116,16 @@ def cmd_filings(args):
         # Today's list can still grow, so only mark finished days as done.
         if day < end:
             state["last_complete_date"] = iso
-            save("state.json", state)
         if docs:
             print(f"{iso}: {len(docs)} annual report(s)")
         day += dt.timedelta(days=1)
+    if (end - start).days >= 7 and seen == 0:
+        sys.exit(f"EDINET listed no filings at all between {start} and {end}. "
+                 "That can't be right, so nothing was saved. Check the API key.")
     save("fundamentals.json", funds)
-    print(f"fundamentals.json: {len(funds)} companies ({downloads} new downloads)")
+    save("state.json", state)
+    print(f"fundamentals.json: {len(funds)} companies ({downloads} new downloads, "
+          f"{seen} filings listed)")
 
 
 def _latest(series, i=0):

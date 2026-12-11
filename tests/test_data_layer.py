@@ -101,11 +101,39 @@ class FactsTest(unittest.TestCase):
         self.assertFalse(edinet.is_listed_annual_report({**ok, "withdrawalStatus": "1"}))
 
 
+class FakeResponse(io.BytesIO):
+    def __init__(self, body):
+        super().__init__(body)
+        self.headers = {"Content-Type": "application/json"}
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+
+class DocumentListTest(unittest.TestCase):
+    def client(self, body):
+        return edinet.Client("k", min_interval=0, opener=lambda req, timeout: FakeResponse(body))
+
+    def test_bad_key_reported_as_200_is_an_error(self):
+        body = b'{"StatusCode": 401, "message": "Access denied due to invalid subscription key."}'
+        with self.assertRaisesRegex(edinet.EdinetError, "invalid subscription key"):
+            self.client(body).list_documents("2026-06-20")
+
+    def test_good_list(self):
+        body = json.dumps({"metadata": {"status": "200"}, "results": [{"docID": "S1"}]}).encode()
+        self.assertEqual(self.client(body).list_documents("2026-06-20"), [{"docID": "S1"}])
+
+
 class FakeClient:
     def __init__(self, *a, **k):
         pass
 
     def list_documents(self, date):
+        if date == "2026-06-19":
+            return [{"docID": "OTHER", "docTypeCode": "350"}]
         if date == "2026-06-20":
             return [{"docID": "S100TEST", "edinetCode": "E02144", "secCode": "72030",
                      "docTypeCode": "120", "csvFlag": "1", "withdrawalStatus": "0",
