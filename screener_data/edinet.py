@@ -225,8 +225,14 @@ def _period(context):
 def extract(facts, fields):
     """Turn raw facts into {field_key: [value_this_year, prior_1, ...]}.
 
-    For each field the first element ID (in catalog order) that has any value
-    wins. Consolidated figures beat non-consolidated ones."""
+    Consolidated (group) figures always beat parent-only ones, even when the
+    parent-only figure sits under an element listed earlier: an IFRS company
+    such as Toyota reports group revenue under the IFRS element and its
+    parent-only sales under the Japanese GAAP one. Within each kind, the
+    first element ID (in catalog order) that has any value wins, and a
+    series never mixes the two kinds. A company that reports any group
+    figures gets no parent-only fallback at all, because a parent-only
+    number next to group numbers would mislead a screen."""
     index = {}
     for f in facts:
         years_ago, nonconsol = _period(f["context"])
@@ -236,17 +242,21 @@ def extract(facts, fields):
         if val is None:
             continue
         rank = 1 if (nonconsol or f["consolidated"] == "個別") else 0
-        key = (f["element"], years_ago)
-        if key not in index or rank < index[key][0]:
-            index[key] = (rank, val)
+        index.setdefault((f["element"], years_ago, rank), val)
 
+    has_group = any(k[2] == 0 for k in index)
     out = {}
     for field in fields:
-        for element in field["elements"]:
-            series = [index.get((element, y), (None, None))[1] for y in range(5)]
-            if any(v is not None for v in series):
-                while series and series[-1] is None:
-                    series.pop()
-                out[field["key"]] = series
+        # Dividends are a parent-company figure even in group reports.
+        ranks = (0, 1) if field.get("parent_ok") or not has_group else (0,)
+        for rank in ranks:
+            for element in field["elements"]:
+                series = [index.get((element, y, rank)) for y in range(5)]
+                if any(v is not None for v in series):
+                    while series and series[-1] is None:
+                        series.pop()
+                    out[field["key"]] = series
+                    break
+            if field["key"] in out:
                 break
     return out

@@ -23,6 +23,8 @@ from .fields import EDINET_FIELDS, catalog
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(HERE, "data")
 BACKFILL_DAYS = 400
+# Bump when the parser changes, so filings already read are read again.
+EXTRACT_VERSION = 2
 JST = dt.timezone(dt.timedelta(hours=9))
 
 ATTRIBUTION = {
@@ -92,7 +94,8 @@ def cmd_filings(args):
             have = funds.get(code)
             if have and have.get("period_end", "") > (doc.get("periodEnd") or ""):
                 continue  # we already hold a newer year
-            if have and have.get("doc_id") == doc["docID"]:
+            if have and have.get("doc_id") == doc["docID"] \
+                    and have.get("v") == EXTRACT_VERSION:
                 continue
             if downloads >= args.max_docs:
                 save("fundamentals.json", funds)
@@ -108,6 +111,7 @@ def cmd_filings(args):
             downloads += 1
             funds[code] = {
                 "doc_id": doc["docID"],
+                "v": EXTRACT_VERSION,
                 "edinet_code": doc.get("edinetCode"),
                 "period_end": doc.get("periodEnd"),
                 "submitted": doc.get("submitDateTime"),
@@ -193,8 +197,8 @@ def cmd_publish(_args):
 def main(argv=None):
     p = argparse.ArgumentParser(prog="python -m screener_data")
     p.add_argument("command", choices=["update", "companies", "filings", "publish"])
-    p.add_argument("--max-docs", type=int, default=1500,
-                   help="most filings to download in one run (default 1500)")
+    p.add_argument("--max-docs", type=int, default=4000,
+                   help="most filings to download in one run (default 4000)")
     p.add_argument("--interval", type=float, default=1.0,
                    help="seconds between EDINET calls (default 1)")
     args = p.parse_args(argv)
