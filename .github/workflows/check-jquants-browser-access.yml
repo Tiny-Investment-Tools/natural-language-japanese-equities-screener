@@ -1,0 +1,29 @@
+name: Check J-Quants browser access
+
+# Answers one question, without any API key: will J-Quants let a web page
+# call its API straight from a visitor's browser (CORS)? If yes, the public
+# screener can offer "bring your own key" live prices. Run it by hand from
+# the Actions tab.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask J-Quants as a browser would
+        run: |
+          curl -s -i -X OPTIONS "https://api.jquants.com/v2/equities/master" \
+            -H "Origin: https://tinyinvestmenttools.xyz" \
+            -H "Access-Control-Request-Method: GET" \
+            -H "Access-Control-Request-Headers: x-api-key" | tee preflight.txt
+          echo
+          if grep -qi '^access-control-allow-origin' preflight.txt; then
+            echo "::notice::J-Quants allows browser calls. Bring-your-own-key on the public page can work."
+          else
+            echo "::warning::No CORS header. Browsers can't call J-Quants directly; private copies must run locally."
+          fi

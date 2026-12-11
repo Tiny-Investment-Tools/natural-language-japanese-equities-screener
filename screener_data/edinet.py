@@ -1,0 +1,245 @@
+"""EDINET (Financial Services Agency) client and parsers.
+
+Where the data comes from
+  EDINET is the FSA's official filing system. Every listed company files its
+  annual securities report (有価証券報告書) there, with the numbers tagged in
+  XBRL. The API is free; you need a free API key from
+  https://api.edinet-fsa.go.jp/ (EDINET account -> API key issuance screen).
+
+How it is fetched
+  1. Company list: a zip of a Shift_JIS CSV, no key needed.
+  2. Document list API: one call per calendar day lists every filing that day.
+  3. Document API with type=5: a zip of CSV files that EDINET converts from
+     the XBRL (UTF-16LE, tab separated). We read numbers straight from those.
+
+Licence
+  Public Data License 1.0 (PDL1.0): reuse, including commercial and public
+  display, is allowed if you credit the source and say when data was edited.
+
+Uses only the Python standard library.
+"""
+
+import csv
+import io
+import json
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import zipfile
+
+API = "https://api.edinet-fsa.go.jp/api/v2"
+CODE_LIST_URL = "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip"
+USER_AGENT = "tiny-investment-tools-screener/0.1"
+
+DOC_ANNUAL_REPORT = "120"      # 有価証券報告書
+DOC_ANNUAL_AMENDMENT = "130"   # 訂正有価証券報告書 (handled later)
+DOC_HALF_YEAR_REPORT = "160"   # 半期報告書 (handled later)
+
+
+class EdinetError(Exception):
+    pass
+
+
+class Client:
+    """Small polite client. EDINET publishes no numeric rate limit, only that
+    heavy bursts get HTTP 429 and may get a key suspended, so we wait
+    `min_interval` seconds between calls and back off on 429/5xx."""
+
+    def __init__(self, api_key, min_interval=1.0, retries=4, opener=None):
+        if not api_key:
+            raise EdinetError("EDINET_API_KEY is not set. Get a free key at "
+                              "https://api.edinet-fsa.go.jp/ and add it as a secret.")
+        self.api_key = api_key
+        self.min_interval = min_interval
+        self.retries = retries
+        self._last = 0.0
+        self._open = opener or urllib.request.urlopen
+
+    def _get(self, url, params):
+        params = {**params, "Subscription-Key": self.api_key}
+        full = url + "?" + urllib.parse.urlencode(params)
+        for attempt in range(self.retries + 1):
+            wait = self.min_interval - (time.monotonic() - self._last)
+            if wait > 0:
+                time.sleep(wait)
+            self._last = time.monotonic()
+            req = urllib.request.Request(full, headers={"User-Agent": USER_AGENT})
+            try:
+                with self._open(req, timeout=60) as resp:
+                    return resp.read(), resp.headers.get("Content-Type", "")
+            except urllib.error.HTTPError as err:
+                if err.code in (429, 500, 502, 503, 504) and attempt < self.retries:
+                    time.sleep(min(60, 5 * 2 ** attempt))
+                    continue
+                raise EdinetError(f"EDINET returned HTTP {err.code} for {url}") from None
+            except urllib.error.URLError as err:
+                if attempt < self.retries:
+                    time.sleep(5 * 2 ** attempt)
+                    continue
+                raise EdinetError(f"Could not reach EDINET: {err.reason}") from None
+        raise EdinetError("unreachable")
+
+    def list_documents(self, date):
+        """Every filing submitted on `date` (YYYY-MM-DD)."""
+        body, _ = self._get(f"{API}/documents.json", {"date": date, "type": 2})
+        data = json.loads(body)
+        # EDINET reports some errors as HTTP 200 with a status field.
+        status = str(data.get("metadata", {}).get("status", data.get("statusCode", "200")))
+        if status != "200":
+            msg = data.get("metadata", {}).get("message") or data.get("message")
+            raise EdinetError(f"EDINET document list for {date} failed: {status} {msg}")
+        return data.get("results", [])
+
+    def fetch_csv_zip(self, doc_id):
+        """The XBRL-to-CSV zip for one filing."""
+        body, ctype = self._get(f"{API}/documents/{doc_id}", {"type": 5})
+        if "json" in ctype:  # errors come back as JSON instead of a zip
+            raise EdinetError(f"EDINET could not return CSV for {doc_id}: {body[:200]!r}")
+        return body
+
+
+def is_listed_annual_report(doc):
+    """True for a live annual report from a listed company that has CSV data."""
+    return (doc.get("docTypeCode") == DOC_ANNUAL_REPORT
+            and bool(doc.get("secCode"))
+            and doc.get("csvFlag") == "1"
+            and doc.get("withdrawalStatus", "0") == "0")
+
+
+def sec_code(raw):
+    """EDINET uses 5-character codes (72030); the market uses 4 (7203).
+    New-style codes with letters (e.g. 130A0) work the same way."""
+    raw = (raw or "").strip()
+    if len(raw) == 5 and raw.endswith("0"):
+        return raw[:4]
+    return raw
+
+
+# ------------------------------------------------------------- company list
+
+def download_code_list(opener=None):
+    req = urllib.request.Request(CODE_LIST_URL, headers={"User-Agent": USER_AGENT})
+    with (opener or urllib.request.urlopen)(req, timeout=120) as resp:
+        return resp.read()
+
+
+def parse_code_list(zip_bytes):
+    """Listed domestic companies from the EDINET code list.
+
+    The CSV is Shift_JIS. Row 1 is the download date and count, row 2 the
+    headers. Only rows that are listed (上場) and have a securities code are
+    kept, keyed by the 4-character code."""
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as z:
+        name = next(n for n in z.namelist() if n.lower().endswith(".csv"))
+        text = z.read(name).decode("cp932")
+    rows = list(csv.reader(io.StringIO(text)))
+    header_idx = next(i for i, r in enumerate(rows[:5]) if r and "ＥＤＩＮＥＴコード" in r[0])
+    header = rows[header_idx]
+    col = {h: i for i, h in enumerate(header)}
+
+    def get(r, h):
+        i = col.get(h)
+        return r[i].strip() if i is not None and i < len(r) else ""
+
+    out = {}
+    for r in rows[header_idx + 1:]:
+        if not r:
+            continue
+        code = sec_code(get(r, "証券コード"))
+        if not code or get(r, "上場区分") != "上場":
+            continue
+        out[code] = {
+            "code": code,
+            "edinet_code": get(r, "ＥＤＩＮＥＴコード"),
+            "name": get(r, "提出者名"),
+            "name_en": get(r, "提出者名（英字）"),
+            "industry": get(r, "提出者業種"),
+            "fiscal_year_end": get(r, "決算日"),
+            "consolidated": get(r, "連結の有無") == "有",
+        }
+    return out
+
+
+# --------------------------------------------------------- XBRL-to-CSV facts
+
+def read_facts(zip_bytes):
+    """All rows from the main report CSV(s) in a type=5 zip.
+
+    The zip holds the report (jpcrp...) and audit reports (jpaud...). Files
+    are UTF-16 with a BOM, tab separated, quoted. Returns a list of dicts with
+    keys element, context, consolidated, value."""
+    facts = []
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as z:
+        for name in z.namelist():
+            base = name.rsplit("/", 1)[-1]
+            if not (base.startswith("jpcrp") and base.endswith(".csv")):
+                continue
+            text = z.read(name).decode("utf-16")
+            reader = csv.reader(io.StringIO(text), delimiter="\t")
+            next(reader, None)  # header
+            for r in reader:
+                if len(r) < 9:
+                    continue
+                facts.append({"element": r[0], "context": r[2],
+                              "consolidated": r[4], "value": r[8]})
+    return facts
+
+
+def _number(value):
+    v = value.strip().replace(",", "")
+    if v in ("", "－", "-", "―", "—"):
+        return None
+    try:
+        n = float(v)
+    except ValueError:
+        return None
+    return int(n) if n.is_integer() and abs(n) < 1e18 and "." not in v else n
+
+
+def _period(context):
+    """'CurrentYearDuration' -> 0, 'Prior3YearInstant' -> 3, else None.
+    Contexts with a member suffix (segments, non-consolidated) are not
+    plain company totals, except the non-consolidated member, which we use
+    when the company has no consolidated figures."""
+    base, _, member = context.partition("_")
+    if member and member != "NonConsolidatedMember":
+        return None, False
+    nonconsol = member == "NonConsolidatedMember"
+    if base.startswith("CurrentYear"):
+        return 0, nonconsol
+    if base.startswith("Prior") and "Year" in base:
+        n = base[len("Prior"):base.index("Year")]
+        if n.isdigit():
+            return int(n), nonconsol
+    return None, False
+
+
+def extract(facts, fields):
+    """Turn raw facts into {field_key: [value_this_year, prior_1, ...]}.
+
+    For each field the first element ID (in catalog order) that has any value
+    wins. Consolidated figures beat non-consolidated ones."""
+    index = {}
+    for f in facts:
+        years_ago, nonconsol = _period(f["context"])
+        if years_ago is None or years_ago > 4:
+            continue
+        val = _number(f["value"])
+        if val is None:
+            continue
+        rank = 1 if (nonconsol or f["consolidated"] == "個別") else 0
+        key = (f["element"], years_ago)
+        if key not in index or rank < index[key][0]:
+            index[key] = (rank, val)
+
+    out = {}
+    for field in fields:
+        for element in field["elements"]:
+            series = [index.get((element, y), (None, None))[1] for y in range(5)]
+            if any(v is not None for v in series):
+                while series and series[-1] is None:
+                    series.pop()
+                out[field["key"]] = series
+                break
+    return out
