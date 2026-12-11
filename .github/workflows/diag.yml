@@ -1,0 +1,17 @@
+name: Diag inspect filings
+on:
+  push:
+    branches: [claude/project-thread-9zuwjo-diag]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python diag/inspect.py S100Y8NY S100YE2C S100YGH5 | head -300
