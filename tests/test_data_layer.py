@@ -153,6 +153,21 @@ class FactsTest(unittest.TestCase):
         ]))
         self.assertEqual(edinet.extract(facts, EDINET_FIELDS)["revenue"], [18])
 
+    def test_parent_only_company_with_memberless_share_counts(self):
+        # Real parent-only filers (e.g. Hokuryo 1384) also report share
+        # counts and audit fees with no member; those are not group results.
+        facts = edinet.read_facts(xbrl_csv_zip([
+            fact("jpcrp_cor:NumberOfSharesHeld", "CurrentYearInstant", "1000", "その他"),
+            fact("jpcrp_cor:AuditFeesReportingCompany", "CurrentYearDuration", "30", "その他"),
+            fact("jpcrp_cor:NetSalesSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "18", "その他"),
+            fact("jpcrp_cor:NetIncomeLossSummaryOfBusinessResults",
+                 "CurrentYearDuration_NonConsolidatedMember", "2", "その他"),
+        ]))
+        got = edinet.extract(facts, EDINET_FIELDS)
+        self.assertEqual(got["revenue"], [18])
+        self.assertEqual(got["net_income"], [2])
+
     def test_annual_report_filter(self):
         ok = {"docTypeCode": "120", "secCode": "72030", "csvFlag": "1", "withdrawalStatus": "0"}
         self.assertTrue(edinet.is_listed_annual_report(ok))
