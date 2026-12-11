@@ -83,13 +83,18 @@ class Client:
     def list_documents(self, date):
         """Every filing submitted on `date` (YYYY-MM-DD)."""
         body, _ = self._get(f"{API}/documents.json", {"date": date, "type": 2})
-        data = json.loads(body)
-        # EDINET reports some errors as HTTP 200 with a status field.
-        status = str(data.get("metadata", {}).get("status", data.get("statusCode", "200")))
-        if status != "200":
-            msg = data.get("metadata", {}).get("message") or data.get("message")
-            raise EdinetError(f"EDINET document list for {date} failed: {status} {msg}")
-        return data.get("results", [])
+        try:
+            data = json.loads(body)
+        except ValueError:
+            raise EdinetError(f"EDINET document list for {date} was not JSON: {body[:200]!r}") from None
+        # EDINET reports some errors, such as a bad API key, as HTTP 200 with
+        # a body like {"StatusCode": 401, "message": "..."} and no results.
+        meta = data.get("metadata") or {}
+        status = str(meta.get("status") or data.get("StatusCode") or data.get("statusCode") or "")
+        if status != "200" or not isinstance(data.get("results"), list):
+            msg = meta.get("message") or data.get("message") or str(data)[:200]
+            raise EdinetError(f"EDINET document list for {date} failed ({status or 'no status'}): {msg}")
+        return data["results"]
 
     def fetch_csv_zip(self, doc_id):
         """The XBRL-to-CSV zip for one filing."""
