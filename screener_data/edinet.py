@@ -270,6 +270,10 @@ def extract(facts, fields):
                                  sum(v is not None for v in cand) > sum(v is not None for v in best)):
                         best = cand
                 series = best
+            if series is None and field.get("fallback"):
+                # Last resort: the financial statements themselves, which
+                # carry only this year and last year.
+                series = _first_series(index, field["fallback"], rank)
             if series is not None:
                 out[field["key"]] = series
                 break
