@@ -325,6 +325,7 @@ function render() {
   $("table").tBodies[0].replaceChildren(body);
   $("more").hidden = hits.length <= state.shown;
   $("results").hidden = false;
+  stamp();
 }
 
 function changed() {
@@ -356,6 +357,25 @@ function downloadCSV() {
   URL.revokeObjectURL(a.href);
 }
 
+// ---------- Japanese accents ----------
+
+// "2026-12-11" -> "令和8年12月11日" (Reiwa era began 1 May 2019).
+function wareki(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
+  if (!m) return "";
+  const [y, mo, d] = [+m[1], +m[2], +m[3]];
+  if (y < 2019 || (y === 2019 && mo < 5)) return "";
+  const n = y - 2018;
+  return `令和${n === 1 ? "元" : n}年${mo}月${d}日`;
+}
+
+function stamp() {
+  const h = $("hanko");
+  h.classList.remove("stamp");
+  void h.offsetWidth; // restart the animation
+  h.classList.add("stamp");
+}
+
 // ---------- start ----------
 
 async function start() {
@@ -365,7 +385,8 @@ async function start() {
     setStatus("Sorry, the company data didn't load. Please refresh the page.", true);
     return;
   }
-  const built = state.meta.built_at ? ` Data as of ${state.meta.built_at.slice(0, 10)}.` : "";
+  const day = (state.meta.built_at || "").slice(0, 10);
+  const built = day ? ` Data as of ${day} (${wareki(day)}).` : "";
   setStatus(`${state.rows.length.toLocaleString("en")} companies loaded.${built}`);
   $("ask").addEventListener("submit", onAsk);
   document.querySelectorAll(".examples a").forEach((a) => a.addEventListener("click", (e) => {
@@ -382,6 +403,7 @@ async function start() {
   });
   $("more").addEventListener("click", () => { state.shown += PAGE; render(); });
   $("csv").addEventListener("click", downloadCSV);
+  $("hanko").addEventListener("click", stamp);
   const shared = fromHash(location.hash, state.fields);
   if (shared) {
     state.filter = shared;
