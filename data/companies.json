@@ -1295,15 +1295,6 @@
   "name": "株式会社テノックス",
   "name_en": "tenox corporation"
  },
- "1909": {
-  "code": "1909",
-  "consolidated": true,
-  "edinet_code": "E25282",
-  "fiscal_year_end": "3月31日",
-  "industry": "機械",
-  "name": "日本ドライケミカル株式会社",
-  "name_en": "Nippon Dry-Chemical CO.,LTD."
- },
  "190A": {
   "code": "190A",
   "consolidated": false,
@@ -17036,6 +17027,15 @@
   "name": "楽天銀行株式会社",
   "name_en": "Rakuten Bank, Ltd."
  },
+ "5840": {
+  "code": "5840",
+  "consolidated": true,
+  "edinet_code": "E38963",
+  "fiscal_year_end": "11月30日",
+  "industry": "保険業",
+  "name": "株式会社日本総険",
+  "name_en": "Nippon Souken Co., Ltd."
+ },
  "5842": {
   "code": "5842",
   "consolidated": true,
@@ -21032,6 +21032,15 @@
   "name": "ログリー株式会社",
   "name_en": ""
  },
+ "657A": {
+  "code": "657A",
+  "consolidated": true,
+  "edinet_code": "E42193",
+  "fiscal_year_end": "10月31日",
+  "industry": "証券、商品先物取引業",
+  "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ株式会社",
+  "name_en": "HiJoJo Partners Inc."
+ },
  "6580": {
   "code": "6580",
   "consolidated": true,
@@ -21886,6 +21895,15 @@
   "industry": "電気機器",
   "name": "ザインエレクトロニクス株式会社",
   "name_en": "THine Electronics, Inc."
+ },
+ "676A": {
+  "code": "676A",
+  "consolidated": true,
+  "edinet_code": "E42339",
+  "fiscal_year_end": "12月31日",
+  "industry": "サービス業",
+  "name": "スマートニュース株式会社",
+  "name_en": ""
  },
  "6770": {
   "code": "6770",
