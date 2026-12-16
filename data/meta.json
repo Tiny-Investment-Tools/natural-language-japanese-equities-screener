@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T15:44+09:00",
+ "built_at": "2026-12-17T06:52+09:00",
  "companies": 3815,
  "companies_with_fundamentals": 3775,
  "credit_en": "Source: EDINET (Financial Services Agency of Japan), PDL1.0. Processed by Tiny Investment Tools; derived fields are our own calculations.",
@@ -18,7 +18,7 @@
   "operating_income": 3598,
   "ordinary_income": 3425,
   "payout_ratio": 2970,
-  "pe_at_fy_end": 3316,
+  "pe_at_fy_end": 3317,
   "revenue": 3703,
   "roe": 3520,
   "total_assets": 3718
