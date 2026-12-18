@@ -12365,15 +12365,6 @@
   "name": "日華化学株式会社",
   "name_en": "NICCA CHEMICAL CO.,LTD."
  },
- "4464": {
-  "code": "4464",
-  "consolidated": true,
-  "edinet_code": "E01057",
-  "fiscal_year_end": "3月31日",
-  "industry": "化学",
-  "name": "株式会社ソフト９９コーポレーション",
-  "name_en": "SOFT99corporation"
- },
  "4465": {
   "code": "4465",
   "consolidated": true,
@@ -22480,6 +22471,15 @@
   "industry": "情報・通信業",
   "name": "アクモス株式会社",
   "name_en": "ACMOS INC."
+ },
+ "688A": {
+  "code": "688A",
+  "consolidated": false,
+  "edinet_code": "E41461",
+  "fiscal_year_end": "3月末日",
+  "industry": "情報・通信業",
+  "name": "株式会社コネクティ",
+  "name_en": ""
  },
  "6890": {
   "code": "6890",
