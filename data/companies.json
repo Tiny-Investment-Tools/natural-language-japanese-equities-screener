@@ -22094,6 +22094,15 @@
   "name": "ＴＯＡ株式会社",
   "name_en": "TOA CORPORATION"
  },
+ "680A": {
+  "code": "680A",
+  "consolidated": false,
+  "edinet_code": "E42354",
+  "fiscal_year_end": "9月30日",
+  "industry": "電気機器",
+  "name": "パイフォトニクス株式会社",
+  "name_en": "Pi PHOTONICS, INC."
+ },
  "6810": {
   "code": "6810",
   "consolidated": true,
@@ -22453,6 +22462,15 @@
   "industry": "電気機器",
   "name": "ＯＢＡＲＡ　ＧＲＯＵＰ株式会社",
   "name_en": "Obara Group Incorporated"
+ },
+ "687A": {
+  "code": "687A",
+  "consolidated": false,
+  "edinet_code": "E42314",
+  "fiscal_year_end": "12月31日",
+  "industry": "情報・通信業",
+  "name": "株式会社コスモルート",
+  "name_en": "COSMOROOT Co., Ltd."
  },
  "6882": {
   "code": "6882",
