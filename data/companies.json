@@ -8261,15 +8261,6 @@
   "name": "株式会社クロス・マーケティンググループ",
   "name_en": "Cross Marketing Group Inc."
  },
- "3676": {
-  "code": "3676",
-  "consolidated": true,
-  "edinet_code": "E27655",
-  "fiscal_year_end": "3月31日",
-  "industry": "サービス業",
-  "name": "株式会社デジタルハーツホールディングス",
-  "name_en": "DIGITAL HEARTS HOLDINGS Co., Ltd."
- },
  "3678": {
   "code": "3678",
   "consolidated": true,
@@ -23659,6 +23650,15 @@
   "industry": "小売業",
   "name": "株式会社ハルメクホールディングス",
   "name_en": "halmek holdings Co.,Ltd."
+ },
+ "711A": {
+  "code": "711A",
+  "consolidated": true,
+  "edinet_code": "E42377",
+  "fiscal_year_end": "3月31日",
+  "industry": "食料品",
+  "name": "ユニテックフーズ株式会社",
+  "name_en": ""
  },
  "7120": {
   "code": "7120",
