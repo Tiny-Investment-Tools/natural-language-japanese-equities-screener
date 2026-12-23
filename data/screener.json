@@ -4608,151 +4608,151 @@
   ]
  },
  {
-  "bps": 1277.24,
+  "bps": 1439.3,
   "bps_history": [
+   1439.3,
    1277.24,
    1178.13,
    1100.08,
-   1019.75,
-   955.2
+   1019.75
   ],
-  "cash": 2618800000,
+  "cash": 2746875000,
   "cash_history": [
+   2746875000,
    2618800000,
    2385018000,
    1826070000,
-   1760607000,
-   1976318000
+   1760607000
   ],
   "code": "1438",
-  "dividend_per_share": 36.0,
+  "dividend_per_share": 40.0,
   "dividend_per_share_history": [
+   40.0,
    36.0,
    30.0,
    25.0,
-   20.0,
-   25.0
+   20.0
   ],
-  "doc_id": "S100XCY4",
-  "employees": 151,
+  "doc_id": "S100ZQ21",
+  "employees": 175,
   "employees_history": [
+   175,
    151,
    152,
    134,
-   137,
-   121
+   137
   ],
-  "eps": 118.6,
+  "eps": 147.2,
   "eps_history": [
+   147.2,
    118.6,
    105.84,
    93.25,
-   77.13,
-   69.02
+   77.13
   ],
-  "equity": 4144481000,
+  "equity": 4682921000,
   "equity_history": [
+   4682921000,
    4144481000,
    3820625000,
    3526542000,
-   3268142000,
-   3061094000
+   3268142000
   ],
-  "equity_ratio": 0.717,
+  "equity_ratio": 0.77,
   "equity_ratio_history": [
+   0.77,
    0.717,
    0.722,
    0.751,
-   0.729,
-   0.718
+   0.729
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": 313932000,
+  "free_cash_flow": 271102000,
   "industry": "建設業",
-  "investing_cf": -3296000,
+  "investing_cf": -333742000,
   "investing_cf_history": [
+   -333742000,
    -3296000,
    -114111000,
    -29115000,
-   -441002000,
-   -18343000
+   -441002000
   ],
   "name": "株式会社岐阜造園",
   "name_en": "",
-  "net_income": 384527000,
-  "net_income_growth": 0.1294,
+  "net_income": 477775000,
+  "net_income_growth": 0.2425,
   "net_income_history": [
+   477775000,
    384527000,
    340464000,
    298748000,
-   247071000,
-   221084000
+   247071000
   ],
-  "net_margin": 0.0613,
-  "operating_cf": 317228000,
+  "net_margin": 0.0733,
+  "operating_cf": 604844000,
   "operating_cf_history": [
+   604844000,
    317228000,
    715786000,
    204654000,
-   309557000,
-   319669000
+   309557000
   ],
-  "operating_income": 538282000,
+  "operating_income": 632718000,
   "operating_income_history": [
-   538282000,
-   447218000
+   632718000,
+   538282000
   ],
-  "operating_margin": 0.0858,
-  "ordinary_income": 549108000,
+  "operating_margin": 0.097,
+  "ordinary_income": 650715000,
   "ordinary_income_history": [
+   650715000,
    549108000,
    455947000,
    398664000,
-   369958000,
-   345003000
+   369958000
   ],
-  "payout_ratio": 0.323,
+  "payout_ratio": 0.291,
   "payout_ratio_history": [
+   0.291,
    0.323,
    0.318,
    0.276,
-   0.259,
-   0.387
+   0.259
   ],
-  "pe_at_fy_end": 16.3,
+  "pe_at_fy_end": 15.0,
   "pe_at_fy_end_history": [
+   15.0,
    16.3,
    19.1,
    16.6,
-   13.3,
-   15.1
+   13.3
   ],
-  "period_end": "2025-09-30",
-  "revenue": 6271357000,
-  "revenue_cagr_4y": 0.0983,
-  "revenue_growth": 0.2063,
+  "period_end": "2026-09-30",
+  "revenue": 6520953000,
+  "revenue_cagr_4y": 0.0767,
+  "revenue_growth": 0.0398,
   "revenue_history": [
+   6520953000,
    6271357000,
    5198677000,
    5002157000,
-   4851854000,
-   4309677000
+   4851854000
   ],
-  "roe": 0.097,
+  "roe": 0.108,
   "roe_history": [
+   0.108,
    0.097,
    0.093,
    0.088,
-   0.078,
-   0.074
+   0.078
   ],
-  "total_assets": 5776333000,
+  "total_assets": 6082036000,
   "total_assets_history": [
+   6082036000,
    5776333000,
    5294131000,
    4695863000,
-   4477861000,
-   4263803000
+   4477861000
   ]
  },
  {
@@ -5152,150 +5152,151 @@
   ]
  },
  {
-  "bps": 319.72,
+  "bps": 339.37,
   "bps_history": [
+   339.37,
    319.72,
    303.42,
    293.98,
-   274.64,
-   304.07
+   274.64
   ],
-  "cash": 1626858000,
+  "cash": 3246489000,
   "cash_history": [
+   3246489000,
    1626858000,
    1616316000,
    1616235000,
-   1892412000,
-   2600363000
+   1892412000
   ],
   "code": "1446",
-  "dividend_per_share": 8.0,
+  "dividend_per_share": 10.0,
   "dividend_per_share_history": [
+   10.0,
    8.0,
    8.0,
-   6.0,
    6.0,
    6.0
   ],
-  "doc_id": "S100XBZH",
-  "employees": 591,
+  "doc_id": "S100ZQ1I",
+  "employees": 641,
   "employees_history": [
+   641,
    591,
    568,
    531,
-   530,
-   564
+   530
   ],
-  "eps": 21.23,
+  "eps": 26.35,
   "eps_history": [
+   26.35,
    21.23,
    14.96,
    24.45,
-   11.23,
-   -6.79
+   11.23
   ],
-  "equity": 2961801000,
+  "equity": 3161113000,
   "equity_history": [
+   3161113000,
    2961801000,
    2799618000,
    2706086000,
-   2516850000,
-   3260895000
+   2516850000
   ],
-  "equity_ratio": 0.471,
+  "equity_ratio": 0.407,
   "equity_ratio_history": [
+   0.407,
    0.471,
    0.456,
    0.435,
-   0.388,
-   0.443
+   0.388
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": 326179000,
+  "free_cash_flow": 460006000,
   "industry": "建設業",
-  "investing_cf": -92465000,
+  "investing_cf": -71203000,
   "investing_cf_history": [
+   -71203000,
    -92465000,
    -74179000,
    -41215000,
-   -33741000,
-   -93732000
+   -33741000
   ],
   "name": "株式会社キャンディル",
   "name_en": "CANDEAL Co., Ltd.",
-  "net_income": 196374000,
-  "net_income_growth": 0.4235,
+  "net_income": 244904000,
+  "net_income_growth": 0.2471,
   "net_income_history": [
+   244904000,
    196374000,
    137956000,
    224550000,
-   105540000,
-   -72823000
+   105540000
   ],
-  "net_margin": 0.0142,
-  "operating_cf": 418644000,
+  "net_margin": 0.0166,
+  "operating_cf": 531209000,
   "operating_cf_history": [
+   531209000,
    418644000,
    377866000,
    595460000,
-   467772000,
-   -35518000
+   467772000
   ],
-  "operating_income": 420645000,
+  "operating_income": 485953000,
   "operating_income_history": [
-   420645000,
-   359202000
+   485953000,
+   420645000
   ],
-  "operating_margin": 0.0303,
-  "ordinary_income": 417480000,
+  "operating_margin": 0.0329,
+  "ordinary_income": 488720000,
   "ordinary_income_history": [
+   488720000,
    417480000,
    350393000,
    441661000,
-   303700000,
-   36650000
+   303700000
   ],
-  "payout_ratio": 0.871,
+  "payout_ratio": 0.599,
   "payout_ratio_history": [
+   0.599,
    0.871,
    1.318,
    0.454,
-   0.672,
-   0.874
+   0.672
   ],
-  "pe_at_fy_end": 25.7,
+  "pe_at_fy_end": 20.4,
   "pe_at_fy_end_history": [
+   20.4,
    25.7,
    35.3,
    23.2,
    45.9
   ],
-  "period_end": "2025-09-30",
-  "revenue": 13860556000,
-  "revenue_cagr_4y": 0.0543,
-  "revenue_growth": 0.0481,
+  "period_end": "2026-09-30",
+  "revenue": 14777319000,
+  "revenue_cagr_4y": 0.0701,
+  "revenue_growth": 0.0661,
   "revenue_history": [
+   14777319000,
    13860556000,
    13224257000,
    12309603000,
-   11268815000,
-   11220318000
+   11268815000
   ],
-  "roe": 0.068,
+  "roe": 0.08,
   "roe_history": [
+   0.08,
    0.068,
    0.05,
    0.086,
-   0.037,
-   -0.022
+   0.037
   ],
-  "total_assets": 6282008000,
+  "total_assets": 7769904000,
   "total_assets_history": [
+   7769904000,
    6282008000,
    6134261000,
    6225228000,
-   6480398000,
-   7366592000
+   6480398000
   ]
  },
  {
@@ -95859,63 +95860,70 @@
   ]
  },
  {
-  "bps": 149.81,
+  "bps": null,
   "bps_history": [
+   null,
    149.81,
    187.31,
    162.36,
    149.61
   ],
-  "cash": 1308170000,
+  "cash": null,
   "cash_history": [
+   null,
    1308170000,
    2042844000,
    2326947000,
    1386861000
   ],
   "code": "3187",
-  "dividend_per_share": 3.0,
+  "dividend_per_share": 4.0,
   "dividend_per_share_history": [
+   4.0,
    3.0,
    10.0,
    10.0,
-   10.0,
-   3.0
+   10.0
   ],
-  "doc_id": "S100XCKW",
-  "employees": 289,
+  "doc_id": "S100ZPZW",
+  "employees": null,
   "employees_history": [
+   null,
    289,
    274,
    251,
    238
   ],
-  "eps": -24.55,
+  "eps": null,
   "eps_history": [
+   null,
    -24.55,
    34.63,
    28.39,
    33.4
   ],
-  "equity": 2903745000,
+  "equity": null,
   "equity_history": [
+   null,
    2903745000,
    3574946000,
    3053727000,
    2800681000
   ],
-  "equity_ratio": 0.309,
+  "equity_ratio": null,
   "equity_ratio_history": [
+   null,
    0.309,
    0.368,
    0.327,
    0.363
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": -790136000,
+  "free_cash_flow": null,
   "industry": "小売業",
-  "investing_cf": -734624000,
+  "investing_cf": null,
   "investing_cf_history": [
+   null,
    -734624000,
    -419876000,
    -443308000,
@@ -95923,37 +95931,36 @@
   ],
   "name": "株式会社ミラタップ",
   "name_en": "miratap inc.",
-  "net_income": -447885000,
-  "net_income_growth": -1.705,
+  "net_income": null,
+  "net_income_growth": null,
   "net_income_history": [
+   null,
    -447885000,
    635329000,
    525011000,
    606240000
   ],
-  "net_margin": -0.0267,
-  "operating_cf": -55512000,
+  "net_margin": null,
+  "operating_cf": null,
   "operating_cf_history": [
+   null,
    -55512000,
    536765000,
    437188000,
    714994000
   ],
-  "operating_income": -282306000,
-  "operating_income_history": [
-   -282306000,
-   830177000
-  ],
-  "operating_margin": -0.0169,
-  "ordinary_income": -291757000,
+  "operating_margin": null,
+  "ordinary_income": null,
   "ordinary_income_history": [
+   null,
    -291757000,
    796541000,
    1038125000,
    942573000
   ],
-  "payout_ratio": null,
+  "payout_ratio": 0.445,
   "payout_ratio_history": [
+   0.445,
    null,
    0.291,
    0.446,
@@ -95962,29 +95969,33 @@
   "pe_at_fy_end": null,
   "pe_at_fy_end_history": [
    null,
+   null,
    11.64,
    29.55,
    28.26
   ],
-  "period_end": "2025-09-30",
-  "revenue": 16746745000,
+  "period_end": "2026-09-30",
+  "revenue": null,
   "revenue_cagr_4y": null,
-  "revenue_growth": 0.0387,
+  "revenue_growth": null,
   "revenue_history": [
+   null,
    16746745000,
    16123140000,
    15495845000,
    13257520000
   ],
-  "roe": -0.146,
+  "roe": null,
   "roe_history": [
+   null,
    -0.146,
    0.198,
    0.183,
    0.218
   ],
-  "total_assets": 8790569000,
+  "total_assets": null,
   "total_assets_history": [
+   null,
    8790569000,
    9357625000,
    9102647000,
@@ -123121,69 +123132,82 @@
   ]
  },
  {
-  "bps": 40.87,
+  "bps": 15.33,
   "bps_history": [
+   15.33,
    40.87
   ],
-  "cash": 919150000,
+  "cash": 918606000,
   "cash_history": [
+   918606000,
    919150000
   ],
   "code": "3624",
-  "doc_id": "S100XBJN",
-  "employees": 50,
+  "doc_id": "S100ZPYW",
+  "employees": 34,
   "employees_history": [
+   34,
    50
   ],
-  "eps": -49.58,
+  "eps": -24.36,
   "eps_history": [
+   -24.36,
    -49.58
   ],
-  "equity": 804712000,
+  "equity": 1012840000,
   "equity_history": [
+   1012840000,
    804712000
   ],
-  "equity_ratio": 0.601,
+  "equity_ratio": 0.896,
   "equity_ratio_history": [
+   0.896,
    0.601
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": -700334000,
+  "free_cash_flow": -532211000,
   "industry": "情報・通信業",
-  "investing_cf": -233739000,
+  "investing_cf": -24942000,
   "investing_cf_history": [
+   -24942000,
    -233739000
   ],
   "name": "アクセルマーク株式会社",
   "name_en": "AXEL MARK INC.",
-  "net_income": -763131000,
+  "net_income": -762281000,
   "net_income_growth": null,
   "net_income_history": [
+   -762281000,
    -763131000
   ],
-  "net_margin": -0.7839,
-  "operating_cf": -466595000,
+  "net_margin": -0.6028,
+  "operating_cf": -507269000,
   "operating_cf_history": [
+   -507269000,
    -466595000
   ],
-  "operating_income": -520283000,
+  "operating_income": -497582000,
   "operating_income_history": [
+   -497582000,
    -520283000
   ],
-  "operating_margin": -0.5344,
-  "ordinary_income": -672303000,
+  "operating_margin": -0.3935,
+  "ordinary_income": -555096000,
   "ordinary_income_history": [
+   -555096000,
    -672303000
   ],
-  "period_end": "2025-09-30",
-  "revenue": 973566000,
+  "period_end": "2026-09-30",
+  "revenue": 1264508000,
   "revenue_cagr_4y": null,
-  "revenue_growth": null,
+  "revenue_growth": 0.2988,
   "revenue_history": [
+   1264508000,
    973566000
   ],
-  "total_assets": 1325631000,
+  "total_assets": 1117762000,
   "total_assets_history": [
+   1117762000,
    1325631000
   ]
  },
@@ -158621,107 +158645,121 @@
   ]
  },
  {
-  "bps": 384.35,
+  "bps": 517.58,
   "bps_history": [
+   517.58,
    384.35,
    321.4
   ],
-  "cash": 2599838000,
+  "cash": 2856440000,
   "cash_history": [
+   2856440000,
    2599838000,
    2013957000
   ],
   "code": "4055",
-  "dividend_per_share": 10.0,
+  "dividend_per_share": 11.0,
   "dividend_per_share_history": [
+   11.0,
    10.0,
    8.0,
    6.55,
-   6.0,
-   8.0
+   6.0
   ],
-  "doc_id": "S100XD2T",
-  "employees": 368,
+  "doc_id": "S100ZPW3",
+  "employees": 390,
   "employees_history": [
+   390,
    368,
    332
   ],
-  "eps": 67.19,
+  "eps": 84.27,
   "eps_history": [
+   84.27,
    67.19,
    42.4
   ],
-  "equity": 2913059000,
+  "equity": 3898395000,
   "equity_history": [
+   3898395000,
    2913059000,
    2435811000
   ],
-  "equity_ratio": 0.795,
+  "equity_ratio": 0.798,
   "equity_ratio_history": [
+   0.798,
    0.795,
    0.834
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 635816000,
+  "free_cash_flow": 463689000,
   "industry": "情報・通信業",
-  "investing_cf": -123129000,
+  "investing_cf": -202129000,
   "investing_cf_history": [
+   -202129000,
    -123129000,
    -21592000
   ],
   "name": "ティアンドエスグループ株式会社",
   "name_en": "T&S Group Inc.",
-  "net_income": 509237000,
-  "net_income_growth": 0.5846,
+  "net_income": 631930000,
+  "net_income_growth": 0.2409,
   "net_income_history": [
+   631930000,
    509237000,
    321357000
   ],
-  "net_margin": 0.1241,
-  "operating_cf": 758945000,
+  "net_margin": 0.1385,
+  "operating_cf": 665818000,
   "operating_cf_history": [
+   665818000,
    758945000,
    363886000
   ],
-  "operating_income": 756443000,
+  "operating_income": 857380000,
   "operating_income_history": [
-   756443000,
-   519799000
+   857380000,
+   756443000
   ],
-  "operating_margin": 0.1843,
-  "ordinary_income": 753712000,
+  "operating_margin": 0.1879,
+  "ordinary_income": 862934000,
   "ordinary_income_history": [
+   862934000,
    753712000,
    520496000
   ],
-  "payout_ratio": 0.364,
+  "payout_ratio": 0.323,
   "payout_ratio_history": [
+   0.323,
    0.364,
    0.3,
    0.105,
-   0.103,
-   0.101
+   0.103
   ],
-  "pe_at_fy_end": 16.91,
+  "pe_at_fy_end": 19.06,
   "pe_at_fy_end_history": [
+   19.06,
    16.91,
    44.8
   ],
-  "period_end": "2025-09-30",
-  "revenue": 4103317000,
+  "period_end": "2026-09-30",
+  "revenue": 4563850000,
   "revenue_cagr_4y": null,
-  "revenue_growth": 0.3767,
+  "revenue_growth": 0.1122,
   "revenue_history": [
+   4563850000,
    4103317000,
    2980491000
   ],
-  "roe": 0.19,
+  "roe": 0.186,
   "roe_history": [
+   0.186,
    0.19,
    0.132
   ],
-  "total_assets": 3662958000,
+  "total_assets": 4851689000,
   "total_assets_history": [
+   4851689000,
    3662958000,
    2921098000
   ]
@@ -160199,120 +160237,134 @@
   ]
  },
  {
-  "bps": 349.06,
+  "bps": 426.01,
   "bps_history": [
+   426.01,
    349.06,
    284.24,
    223.69
   ],
-  "cash": 14564506000,
+  "cash": 16526470000,
   "cash_history": [
+   16526470000,
    14564506000,
    10189718000,
    8278003000
   ],
   "code": "4071",
-  "dividend_per_share": 29.0,
+  "dividend_per_share": 50.0,
   "dividend_per_share_history": [
+   50.0,
    29.0,
    16.0,
    13.0,
-   9.0,
-   7.2
+   9.0
   ],
-  "doc_id": "S100XD0A",
-  "employees": 469,
+  "doc_id": "S100ZPZ1",
+  "employees": 549,
   "employees_history": [
+   549,
    469,
    429,
    305
   ],
-  "eps": 78.6,
+  "eps": 125.38,
   "eps_history": [
+   125.38,
    78.6,
    73.13,
    63.83
   ],
-  "equity": 14809072000,
+  "equity": 17910041000,
   "equity_history": [
+   17910041000,
    14809072000,
    12099836000,
    9445733000
   ],
-  "equity_ratio": 0.7939,
+  "equity_ratio": 0.8159,
   "equity_ratio_history": [
+   0.8159,
    0.7939,
    0.7837,
    0.7859
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 4990327000,
+  "free_cash_flow": 4203661000,
   "industry": "サービス業",
-  "investing_cf": -164091000,
+  "investing_cf": -1192698000,
   "investing_cf_history": [
+   -1192698000,
    -164091000,
    -950668000,
    -644708000
   ],
   "name": "株式会社プラスアルファ・コンサルティング",
   "name_en": "Plus Alpha Consulting Co., Ltd.",
-  "net_income": 3258678000,
-  "net_income_growth": 0.0538,
+  "net_income": 5308064000,
+  "net_income_growth": 0.6289,
   "net_income_history": [
+   5308064000,
    3258678000,
    3092230000,
    2620777000
   ],
-  "net_margin": 0.1907,
-  "operating_cf": 5154418000,
+  "net_margin": 0.2754,
+  "operating_cf": 5396359000,
   "operating_cf_history": [
+   5396359000,
    5154418000,
    3318821000,
    3307907000
   ],
-  "operating_income": 6378692000,
+  "operating_income": 7531940000,
   "operating_income_history": [
-   6378692000,
-   4529348000
+   7531940000,
+   6378692000
   ],
-  "operating_margin": 0.3734,
-  "ordinary_income": 6320449000,
+  "operating_margin": 0.3907,
+  "ordinary_income": 7526494000,
   "ordinary_income_history": [
+   7526494000,
    6320449000,
    4529770000,
    3678778000
   ],
-  "payout_ratio": 0.3385,
+  "payout_ratio": 0.4036,
   "payout_ratio_history": [
+   0.4036,
    0.3385,
    0.2085,
    0.2017,
-   0.2012,
-   0.2016
+   0.2012
   ],
-  "pe_at_fy_end": 31.7,
+  "pe_at_fy_end": 16.3,
   "pe_at_fy_end_history": [
+   16.3,
    31.7,
    29.9,
    43.9
   ],
-  "period_end": "2025-09-30",
-  "revenue": 17084345000,
+  "period_end": "2026-09-30",
+  "revenue": 19277301000,
   "revenue_cagr_4y": null,
-  "revenue_growth": 0.2278,
+  "revenue_growth": 0.1284,
   "revenue_history": [
+   19277301000,
    17084345000,
    13914489000,
    11171752000
   ],
-  "roe": 0.2426,
+  "roe": 0.325,
   "roe_history": [
+   0.325,
    0.2426,
    0.2874,
    0.2775
   ],
-  "total_assets": 18628924000,
+  "total_assets": 21906184000,
   "total_assets_history": [
+   21906184000,
    18628924000,
    15410871000,
    12016040000
@@ -168328,135 +168380,133 @@
   ]
  },
  {
-  "bps": 323.29,
+  "bps": 470.83,
   "bps_history": [
+   470.83,
    323.29,
    327.16,
    265.18,
-   207.81,
-   325.58
+   207.81
   ],
-  "cash": 1018964000,
+  "cash": 787181000,
   "cash_history": [
+   787181000,
    1018964000,
    714163000,
    468310000,
-   679248000,
-   925551000
+   679248000
   ],
   "code": "4196",
-  "doc_id": "S100XCJL",
-  "employees": 124,
+  "doc_id": "S100ZQ13",
+  "employees": 158,
   "employees_history": [
+   158,
    124,
    115,
    90,
-   96,
-   89
+   96
   ],
-  "eps": 10.76,
+  "eps": 143.55,
   "eps_history": [
+   143.55,
    10.76,
    59.68,
    80.5,
-   -112.35,
-   88.79
+   -112.35
   ],
-  "equity": 790514000,
+  "equity": 1186736000,
   "equity_history": [
+   1186736000,
    790514000,
    810290000,
    652722000,
-   522251000,
-   797019000
+   522251000
   ],
-  "equity_ratio": 0.4395,
+  "equity_ratio": 0.534,
   "equity_ratio_history": [
+   0.534,
    0.4395,
    0.4804,
    0.4741,
-   0.3841,
-   0.5312
+   0.3841
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 256771000,
+  "free_cash_flow": -135953000,
   "industry": "情報・通信業",
-  "investing_cf": 207551000,
+  "investing_cf": -198536000,
   "investing_cf_history": [
+   -198536000,
    207551000,
    95583000,
    -261678000,
-   -579823000,
-   -1139000
+   -579823000
   ],
   "name": "株式会社ネオマーケティング",
   "name_en": "NEO MARKETING INC.",
-  "net_income": 26630000,
-  "net_income_growth": -0.8194,
+  "net_income": 353972000,
+  "net_income_growth": 12.2922,
   "net_income_history": [
+   353972000,
    26630000,
    147436000,
    198371000,
-   -280654000,
-   206002000
+   -280654000
   ],
-  "net_margin": 0.0115,
-  "operating_cf": 49220000,
+  "net_margin": 0.1305,
+  "operating_cf": 62583000,
   "operating_cf_history": [
+   62583000,
    49220000,
    -35844000,
    257322000,
-   140354000,
-   278967000
+   140354000
   ],
-  "operating_income": 10849000,
+  "operating_income": 41414000,
   "operating_income_history": [
-   10849000,
-   15501000
+   41414000,
+   10849000
   ],
-  "operating_margin": 0.0047,
-  "ordinary_income": 7654000,
+  "operating_margin": 0.0153,
+  "ordinary_income": 46380000,
   "ordinary_income_history": [
+   46380000,
    7654000,
    14072000,
    313467000,
-   280059000,
-   286536000
+   280059000
   ],
-  "pe_at_fy_end": 106.0,
+  "pe_at_fy_end": 9.0,
   "pe_at_fy_end_history": [
+   9.0,
    106.0,
    17.9,
-   15.5,
-   null,
-   22.3
+   15.5
   ],
-  "period_end": "2025-09-30",
-  "revenue": 2306479000,
-  "revenue_cagr_4y": 0.0597,
-  "revenue_growth": 0.0993,
+  "period_end": "2026-09-30",
+  "revenue": 2712298000,
+  "revenue_cagr_4y": 0.0477,
+  "revenue_growth": 0.1759,
   "revenue_history": [
+   2712298000,
    2306479000,
    2098078000,
    2275453000,
-   2251134000,
-   1829276000
+   2251134000
   ],
-  "roe": 0.0333,
+  "roe": 0.3616,
   "roe_history": [
+   0.3616,
    0.0333,
    0.2016,
-   0.3377,
-   null,
-   0.4084
+   0.3377
   ],
-  "total_assets": 1798826000,
+  "total_assets": 2186347000,
   "total_assets_history": [
+   2186347000,
    1798826000,
    1686792000,
    1376619000,
-   1359655000,
-   1500514000
+   1359655000
   ]
  },
  {
@@ -177569,151 +177619,151 @@
   ]
  },
  {
-  "bps": 499.06,
+  "bps": 493.66,
   "bps_history": [
+   493.66,
    499.06,
    403.14,
    406.68,
-   373.59,
-   339.05
+   373.59
   ],
-  "cash": 5032751000,
+  "cash": 4880074000,
   "cash_history": [
+   4880074000,
    5032751000,
    3826460000,
    3138112000,
-   3958521000,
-   2865030000
+   3958521000
   ],
   "code": "4320",
-  "dividend_per_share": 52.0,
+  "dividend_per_share": null,
   "dividend_per_share_history": [
+   null,
    52.0,
    18.0,
    14.0,
-   12.0,
-   8.0
+   12.0
   ],
-  "doc_id": "S100XB2A",
-  "employees": 443,
+  "doc_id": "S100ZOPL",
+  "employees": 445,
   "employees_history": [
+   445,
    443,
    606,
    610,
-   593,
-   529
+   593
   ],
-  "eps": 98.85,
+  "eps": 45.4,
   "eps_history": [
+   45.4,
    98.85,
    8.19,
    45.91,
-   39.13,
-   42.34
+   39.13
   ],
-  "equity": 8842416000,
+  "equity": 8778344000,
   "equity_history": [
+   8778344000,
    8842416000,
    6599903000,
    6583101000,
-   6082108000,
-   5479172000
+   6082108000
   ],
-  "equity_ratio": 0.652,
+  "equity_ratio": 0.721,
   "equity_ratio_history": [
+   0.721,
    0.652,
    0.542,
    0.541,
-   0.516,
-   0.536
+   0.516
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 1379684000,
+  "free_cash_flow": 1365516000,
   "industry": "情報・通信業",
-  "investing_cf": 393627000,
+  "investing_cf": -812318000,
   "investing_cf_history": [
+   -812318000,
    393627000,
    -630414000,
    -861715000,
-   -763830000,
-   -109386000
+   -763830000
   ],
   "name": "株式会社ＣＥホールディングス",
   "name_en": "CE Holdings Co.,Ltd.",
-  "net_income": 1557814000,
-  "net_income_growth": 11.6221,
+  "net_income": 756548000,
+  "net_income_growth": -0.5144,
   "net_income_history": [
+   756548000,
    1557814000,
    123420000,
    687532000,
-   588002000,
-   632927000
+   588002000
   ],
-  "net_margin": 0.0984,
-  "operating_cf": 986057000,
+  "net_margin": 0.0468,
+  "operating_cf": 2177834000,
   "operating_cf_history": [
+   2177834000,
    986057000,
    752297000,
    795816000,
-   1550678000,
-   1004086000
+   1550678000
   ],
-  "operating_income": 1411597000,
+  "operating_income": 1447862000,
   "operating_income_history": [
-   1411597000,
-   1148240000
+   1447862000,
+   1411597000
   ],
-  "operating_margin": 0.0892,
-  "ordinary_income": 1426759000,
+  "operating_margin": 0.0895,
+  "ordinary_income": 1481989000,
   "ordinary_income_history": [
+   1481989000,
    1426759000,
    1154129000,
    1257217000,
-   1044328000,
-   908798000
+   1044328000
   ],
-  "payout_ratio": 0.486,
+  "payout_ratio": null,
   "payout_ratio_history": [
+   null,
    0.486,
    null,
    1.123,
-   1.142,
-   0.834
+   1.142
   ],
-  "pe_at_fy_end": 7.8,
+  "pe_at_fy_end": 35.9,
   "pe_at_fy_end_history": [
+   35.9,
    7.8,
    56.7,
    12.9,
-   11.8,
-   14.5
+   11.8
   ],
-  "period_end": "2025-09-30",
-  "revenue": 15831137000,
-  "revenue_cagr_4y": 0.0655,
-  "revenue_growth": 0.0877,
+  "period_end": "2026-09-30",
+  "revenue": 16173771000,
+  "revenue_cagr_4y": 0.0423,
+  "revenue_growth": 0.0216,
   "revenue_history": [
+   16173771000,
    15831137000,
    14554161000,
    13632104000,
-   13702572000,
-   12284597000
+   13702572000
   ],
-  "roe": 0.216,
+  "roe": 0.091,
   "roe_history": [
+   0.091,
    0.216,
    0.02,
    0.117,
-   0.11,
-   0.132
+   0.11
   ],
-  "total_assets": 12746428000,
+  "total_assets": 11410019000,
   "total_assets_history": [
+   11410019000,
    12746428000,
    11251531000,
    11244000000,
-   10905398000,
-   9459079000
+   10905398000
   ]
  },
  {
@@ -187148,86 +187198,103 @@
   ]
  },
  {
-  "bps": 128.25,
+  "bps": 140.75,
   "bps_history": [
+   140.75,
    128.25,
    184.85
   ],
-  "cash": 460589000,
+  "cash": 404959000,
   "cash_history": [
+   404959000,
    460589000,
    928509000
   ],
   "code": "4424",
-  "doc_id": "S100XCQC",
-  "employees": 53,
+  "doc_id": "S100ZQ51",
+  "employees": 104,
   "employees_history": [
+   104,
    53,
    45
   ],
-  "eps": -56.6,
+  "eps": 8.6,
   "eps_history": [
+   8.6,
    -56.6,
    -89.62
   ],
-  "equity": 907103000,
+  "equity": 964606000,
   "equity_history": [
+   964606000,
    907103000,
    1279629000
   ],
-  "equity_ratio": 0.577,
+  "equity_ratio": 0.559,
   "equity_ratio_history": [
+   0.559,
    0.577,
    0.623
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -467919000,
+  "free_cash_flow": -55630000,
   "industry": "情報・通信業",
-  "investing_cf": -16390000,
+  "investing_cf": 176464000,
   "investing_cf_history": [
+   176464000,
    -16390000,
    -83389000
   ],
   "name": "株式会社Ａｍａｚｉａ",
   "name_en": "Amazia, inc.",
-  "net_income": -372270000,
+  "net_income": 56549000,
   "net_income_growth": null,
   "net_income_history": [
+   56549000,
    -372270000,
    -589444000
   ],
-  "net_margin": -0.1309,
-  "operating_cf": -451529000,
+  "net_margin": 0.0167,
+  "operating_cf": -232094000,
   "operating_cf_history": [
+   -232094000,
    -451529000,
    -336374000
   ],
-  "operating_income": -361169000,
+  "operating_income": -132423000,
   "operating_income_history": [
-   -361169000,
-   -400612000
+   -132423000,
+   -361169000
   ],
-  "operating_margin": -0.127,
-  "ordinary_income": -357578000,
+  "operating_margin": -0.0392,
+  "ordinary_income": -128973000,
   "ordinary_income_history": [
+   -128973000,
    -357578000,
    -403486000
   ],
-  "period_end": "2025-09-30",
-  "revenue": 2843175000,
+  "pe_at_fy_end": 35.9,
+  "pe_at_fy_end_history": [
+   35.9
+  ],
+  "period_end": "2026-09-30",
+  "revenue": 3379623000,
   "revenue_cagr_4y": null,
-  "revenue_growth": -0.2074,
+  "revenue_growth": 0.1887,
   "revenue_history": [
+   3379623000,
    2843175000,
    3586956000
   ],
-  "roe": -0.362,
+  "roe": 0.064,
   "roe_history": [
+   0.064,
    -0.362,
    -0.485
   ],
-  "total_assets": 1461555000,
+  "total_assets": 1656112000,
   "total_assets_history": [
+   1656112000,
    1461555000,
    1950236000
   ]
@@ -187349,135 +187416,135 @@
   ]
  },
  {
-  "bps": 132.56,
+  "bps": 98.74,
   "bps_history": [
+   98.74,
    132.56,
    133.13,
    179.17,
-   486.86,
-   596.07
+   486.86
   ],
-  "cash": 1236914000,
+  "cash": 1230467000,
   "cash_history": [
+   1230467000,
    1236914000,
    1571435000,
    2622367000,
-   3441507000,
-   10698107000
+   3441507000
   ],
   "code": "4427",
-  "doc_id": "S100XCYG",
-  "employees": 232,
+  "doc_id": "S100ZQ9Z",
+  "employees": 220,
   "employees_history": [
+   220,
    232,
    256,
    282,
-   360,
-   383
+   360
   ],
-  "eps": 1.61,
+  "eps": -37.33,
   "eps_history": [
+   -37.33,
    1.61,
    -124.61,
    -305.07,
-   -81.54,
-   -530.41
+   -81.54
   ],
-  "equity": 1830640000,
+  "equity": 1625507000,
   "equity_history": [
+   1625507000,
    1830640000,
    1767263000,
    1884852000,
-   5035144000,
-   6171365000
+   5035144000
   ],
-  "equity_ratio": 0.376,
+  "equity_ratio": 0.321,
   "equity_ratio_history": [
+   0.321,
    0.376,
    0.373,
    0.304,
-   0.394,
-   0.315
+   0.394
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": -222768000,
+  "free_cash_flow": 94276000,
   "industry": "情報・通信業",
-  "investing_cf": -321755000,
+  "investing_cf": -107510000,
   "investing_cf_history": [
+   -107510000,
    -321755000,
    997152000,
    1434256000,
-   -3125434000,
-   -3063079000
+   -3125434000
   ],
   "name": "株式会社ＥｄｕＬａｂ",
   "name_en": "EduLab, Inc.",
-  "net_income": 16404000,
-  "net_income_growth": null,
+  "net_income": -381475000,
+  "net_income_growth": -24.255,
   "net_income_history": [
+   -381475000,
    16404000,
    -1273591000,
    -3105217000,
-   -818700000,
-   -5255052000
+   -818700000
   ],
-  "net_margin": 0.0026,
-  "operating_cf": 98987000,
+  "net_margin": -0.0657,
+  "operating_cf": 201786000,
   "operating_cf_history": [
+   201786000,
    98987000,
    -1227116000,
    336612000,
-   -581118000,
-   -665011000
+   -581118000
   ],
-  "operating_income": 391647000,
+  "operating_income": 198252000,
   "operating_income_history": [
-   391647000,
-   -325746000
+   198252000,
+   391647000
   ],
-  "operating_margin": 0.0629,
-  "ordinary_income": 450090000,
+  "operating_margin": 0.0341,
+  "ordinary_income": 94317000,
   "ordinary_income_history": [
+   94317000,
    450090000,
    -492616000,
    -616056000,
-   100617000,
-   350433000
+   100617000
   ],
-  "pe_at_fy_end": 225.47,
+  "pe_at_fy_end": -6.0,
   "pe_at_fy_end_history": [
+   -6.0,
    225.47,
    -2.09,
    -1.23,
-   -7.41,
-   -4.33
+   -7.41
   ],
-  "period_end": "2025-09-30",
-  "revenue": 6229675000,
-  "revenue_cagr_4y": -0.1136,
-  "revenue_growth": -0.1277,
+  "period_end": "2026-09-30",
+  "revenue": 5806869000,
+  "revenue_cagr_4y": -0.1217,
+  "revenue_growth": -0.0679,
   "revenue_history": [
+   5806869000,
    6229675000,
    7141884000,
    7061045000,
-   9758424000,
-   10090811000
+   9758424000
   ],
-  "roe": 0.012,
+  "roe": -0.323,
   "roe_history": [
+   -0.323,
    0.012,
    -0.8,
    -0.923,
-   -0.151,
-   -0.902
+   -0.151
   ],
-  "total_assets": 3607827000,
+  "total_assets": 3143607000,
   "total_assets_history": [
+   3143607000,
    3607827000,
    3644354000,
    6021579000,
-   12437892000,
-   18972760000
+   12437892000
   ]
  },
  {
@@ -224684,55 +224751,62 @@
   ]
  },
  {
-  "bps": 591.15,
+  "bps": 801.26,
   "bps_history": [
+   801.26,
    591.15,
    590.33,
    256.73,
    246.98
   ],
-  "cash": 1302301000,
+  "cash": 1850110000,
   "cash_history": [
+   1850110000,
    1302301000,
    1505331000,
    1305025000,
    906224000
   ],
   "code": "4937",
-  "doc_id": "S100XCAJ",
-  "employees": 93,
+  "doc_id": "S100ZQ84",
+  "employees": 88,
   "employees_history": [
-   93,
-   86,
-   50,
-   44
+   88,
+   71,
+   64,
+   38,
+   25
   ],
-  "eps": 12.32,
+  "eps": 212.07,
   "eps_history": [
+   212.07,
    12.32,
    -5.03,
    9.43,
    -19.04
   ],
-  "equity": 2091650000,
+  "equity": 2873819000,
   "equity_history": [
+   2873819000,
    2091650000,
    2140303000,
    772888000,
    742533000
   ],
-  "equity_ratio": 0.651,
+  "equity_ratio": 0.688,
   "equity_ratio_history": [
+   0.688,
    0.651,
    0.682,
    0.489,
    0.475
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -52606000,
+  "free_cash_flow": 727541000,
   "industry": "化学",
-  "investing_cf": -188950000,
+  "investing_cf": -20213000,
   "investing_cf_history": [
+   -20213000,
    -188950000,
    -75557000,
    -49057000,
@@ -224740,59 +224814,66 @@
   ],
   "name": "株式会社Ｗａｑｏｏ",
   "name_en": "",
-  "net_income": 44090000,
-  "net_income_growth": null,
+  "net_income": 752365000,
+  "net_income_growth": 16.0643,
   "net_income_history": [
+   752365000,
    44090000,
    -17405000,
    28360000,
    -57156000
   ],
-  "net_margin": 0.0225,
-  "operating_cf": 136344000,
+  "net_margin": 0.2516,
+  "operating_cf": 747754000,
   "operating_cf_history": [
+   747754000,
    136344000,
    48657000,
    455850000,
    168547000
   ],
-  "operating_income": 150940000,
+  "operating_income": 691766000,
   "operating_income_history": [
-   150940000,
-   56115000
+   691766000,
+   150940000
   ],
-  "operating_margin": 0.077,
-  "ordinary_income": 152398000,
+  "operating_margin": 0.2314,
+  "ordinary_income": 684451000,
   "ordinary_income_history": [
+   684451000,
    152398000,
    57313000,
    287722000,
    -21640000
   ],
-  "pe_at_fy_end": 114.0,
+  "pe_at_fy_end": 11.3,
   "pe_at_fy_end_history": [
+   11.3,
    114.0,
    null,
    236.5
   ],
-  "period_end": "2025-09-30",
-  "revenue": 1960902000,
-  "revenue_cagr_4y": null,
-  "revenue_growth": 0.009,
+  "period_end": "2026-09-30",
+  "revenue": 2990018000,
+  "revenue_cagr_4y": 0.0229,
+  "revenue_growth": 0.5248,
   "revenue_history": [
+   2990018000,
    1960902000,
    1943404000,
    1726314000,
    2731376000
   ],
-  "roe": 0.021,
+  "roe": 0.305,
   "roe_history": [
+   0.305,
    0.021,
    null,
    0.037
   ],
-  "total_assets": 3199164000,
+  "total_assets": 4152154000,
   "total_assets_history": [
+   4152154000,
    3199164000,
    3133514000,
    1581432000,
@@ -249873,149 +249954,150 @@
   ]
  },
  {
-  "bps": 1528.06,
+  "bps": 1687.01,
   "bps_history": [
+   1687.01,
    1528.06,
    1381.69,
    1269.78,
-   1091.97,
-   1017.36
+   1091.97
   ],
-  "cash": 4516925000,
+  "cash": 4998368000,
   "cash_history": [
+   4998368000,
    4516925000,
    4149182000,
    4013035000,
-   3319156000,
-   2940253000
+   3319156000
   ],
   "code": "5533",
-  "dividend_per_share": 68.0,
+  "dividend_per_share": 70.0,
   "dividend_per_share_history": [
+   70.0,
    68.0,
    58.0,
    71.0,
-   44.0,
-   39.0
+   44.0
   ],
-  "doc_id": "S100XCQ3",
-  "employees": 405,
+  "doc_id": "S100ZQ4W",
+  "employees": 442,
   "employees_history": [
+   442,
    405,
    392,
    373,
-   380,
-   381
+   380
   ],
-  "eps": 202.07,
+  "eps": 229.77,
   "eps_history": [
+   229.77,
    202.07,
    189.36,
    204.9,
-   137.73,
-   139.52
+   137.73
   ],
-  "equity": 5310910000,
+  "equity": 5973350000,
   "equity_history": [
+   5973350000,
    5310910000,
    4744734000,
    4243856000,
-   3431177000,
-   3196754000
+   3431177000
   ],
-  "equity_ratio": 0.556,
+  "equity_ratio": 0.508,
   "equity_ratio_history": [
+   0.508,
    0.556,
    0.523,
    0.502,
-   0.44,
-   0.502
+   0.44
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 656006000,
+  "free_cash_flow": -428351000,
   "industry": "不動産業",
-  "investing_cf": -213038000,
+  "investing_cf": -1311738000,
   "investing_cf_history": [
+   -1311738000,
    -213038000,
    -470299000,
    -128701000,
-   -764949000,
-   -365125000
+   -764949000
   ],
   "name": "株式会社エリッツホールディングス",
   "name_en": "Elitz Holdings Co.,Ltd.",
-  "net_income": 699290000,
-  "net_income_growth": 0.09,
+  "net_income": 805057000,
+  "net_income_growth": 0.1512,
   "net_income_history": [
+   805057000,
    699290000,
    641563000,
    654717000,
-   432780000,
-   438409000
+   432780000
   ],
-  "net_margin": 0.1095,
-  "operating_cf": 869044000,
+  "net_margin": 0.1157,
+  "operating_cf": 883387000,
   "operating_cf_history": [
+   883387000,
    869044000,
    720730000,
    890978000,
-   286531000,
-   549812000
+   286531000
   ],
-  "operating_income": 1021983000,
+  "operating_income": 1211908000,
   "operating_income_history": [
-   1021983000,
-   968304000
+   1211908000,
+   1021983000
   ],
-  "operating_margin": 0.16,
-  "ordinary_income": 1021225000,
+  "operating_margin": 0.1741,
+  "ordinary_income": 1216315000,
   "ordinary_income_history": [
+   1216315000,
    1021225000,
    969767000,
    984904000,
-   685168000,
-   649974000
+   685168000
   ],
-  "payout_ratio": 0.48,
+  "payout_ratio": 0.436,
   "payout_ratio_history": [
+   0.436,
    0.48,
    0.73,
    0.625,
-   0.538,
-   0.398
+   0.538
   ],
-  "pe_at_fy_end": 9.9,
+  "pe_at_fy_end": 9.1,
   "pe_at_fy_end_history": [
+   9.1,
    9.9,
    9.1,
    11.5
   ],
-  "period_end": "2025-09-30",
-  "revenue": 6385724000,
-  "revenue_cagr_4y": 0.0875,
-  "revenue_growth": 0.0943,
+  "period_end": "2026-09-30",
+  "revenue": 6960572000,
+  "revenue_cagr_4y": 0.0937,
+  "revenue_growth": 0.09,
   "revenue_history": [
+   6960572000,
    6385724000,
    5835613000,
    5562617000,
-   4864786000,
-   4565649000
+   4864786000
   ],
-  "roe": 0.139,
+  "roe": 0.143,
   "roe_history": [
+   0.143,
    0.139,
    0.143,
    0.171,
-   0.131,
-   0.145
+   0.131
   ],
-  "total_assets": 9551518000,
+  "total_assets": 11749067000,
   "total_assets_history": [
+   11749067000,
    9551518000,
    9079805000,
    8459511000,
-   7793759000,
-   6363161000
+   7793759000
   ]
  },
  {
@@ -260497,142 +260579,145 @@
   ]
  },
  {
-  "bps": 883.34,
+  "bps": 1142.96,
   "bps_history": [
+   1142.96,
    883.34,
    707.78,
    551.24,
-   452.8,
-   325.95
+   452.8
   ],
-  "cash": 2759797000,
+  "cash": 2930135000,
   "cash_history": [
+   2930135000,
    2759797000,
    2460424000,
    1729700000,
-   1620574000,
-   1330228000
+   1620574000
   ],
   "code": "5843",
-  "dividend_per_share": 19.0,
+  "dividend_per_share": 30.0,
   "dividend_per_share_history": [
+   30.0,
    19.0,
    11.0
   ],
-  "doc_id": "S100XCA4",
-  "employees": 118,
+  "doc_id": "S100ZPTU",
+  "employees": 115,
   "employees_history": [
+   115,
    118,
    107,
    108,
-   101,
-   95
+   101
   ],
-  "eps": 188.49,
+  "eps": 282.04,
   "eps_history": [
+   282.04,
    188.49,
    100.73,
    98.44,
-   127.69,
-   52.59
+   127.69
   ],
-  "equity": 2494744000,
+  "equity": 3279932000,
   "equity_history": [
+   3279932000,
    2494744000,
    1977750000,
    1102499000,
-   905613000,
-   651908000
+   905613000
   ],
-  "equity_ratio": 0.467,
+  "equity_ratio": 0.535,
   "equity_ratio_history": [
+   0.535,
    0.467,
    0.43,
    0.324,
-   0.311,
-   0.289
+   0.311
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": 318679000,
+  "free_cash_flow": 199682000,
   "industry": "その他金融業",
-  "investing_cf": -65066000,
+  "investing_cf": -269566000,
   "investing_cf_history": [
+   -269566000,
    -65066000,
    -59408000,
    -53481000,
-   -27172000,
-   -57119000
+   -27172000
   ],
   "name": "ニッポンインシュア株式会社",
   "name_en": "Nippon Insure Co., Ltd.",
-  "net_income": 528467000,
-  "net_income_growth": 0.8866,
+  "net_income": 809369000,
+  "net_income_growth": 0.5315,
   "net_income_history": [
+   809369000,
    528467000,
    280121000,
    196885000,
-   255390000,
-   105186000
+   255390000
   ],
-  "net_margin": 0.1414,
-  "operating_cf": 383745000,
+  "net_margin": 0.1931,
+  "operating_cf": 469248000,
   "operating_cf_history": [
+   469248000,
    383745000,
    196634000,
    64107000,
-   278107000,
-   190254000
+   278107000
   ],
-  "operating_income": 759106000,
+  "operating_income": 1141474000,
   "operating_income_history": [
-   759106000,
-   418239000
+   1141474000,
+   759106000
   ],
-  "operating_margin": 0.2031,
-  "ordinary_income": 775279000,
+  "operating_margin": 0.2723,
+  "ordinary_income": 1159971000,
   "ordinary_income_history": [
+   1159971000,
    775279000,
    410408000,
    292172000,
-   406385000,
-   193268000
+   406385000
   ],
-  "payout_ratio": 0.101,
+  "payout_ratio": 0.106,
   "payout_ratio_history": [
+   0.106,
    0.101,
    0.109
   ],
-  "pe_at_fy_end": 15.9,
+  "pe_at_fy_end": 8.2,
   "pe_at_fy_end_history": [
+   8.2,
    15.9,
    8.3
   ],
-  "period_end": "2025-09-30",
-  "revenue": 3737526000,
-  "revenue_cagr_4y": 0.1457,
-  "revenue_growth": 0.1604,
+  "period_end": "2026-09-30",
+  "revenue": 4192314000,
+  "revenue_cagr_4y": 0.1263,
+  "revenue_growth": 0.1217,
   "revenue_history": [
+   4192314000,
    3737526000,
    3220994000,
    2876511000,
-   2604788000,
-   2169040000
+   2604788000
   ],
-  "roe": 0.236,
+  "roe": 0.28,
   "roe_history": [
+   0.28,
    0.236,
    0.182,
    0.196,
-   0.328,
-   0.176
+   0.328
   ],
-  "total_assets": 5337073000,
+  "total_assets": 6134966000,
   "total_assets_history": [
+   6134966000,
    5337073000,
    4600315000,
    3407640000,
-   2911208000,
-   2256829000
+   2911208000
   ]
  },
  {
@@ -280501,135 +280586,135 @@
   ]
  },
  {
-  "bps": 603.88,
+  "bps": 682.96,
   "bps_history": [
+   682.96,
    603.88,
    728.73,
    915.14,
-   476.49,
-   380.4
+   476.49
   ],
-  "cash": 16367521000,
+  "cash": 8406622000,
   "cash_history": [
+   8406622000,
    16367521000,
    19821084000,
    19394902000,
-   7287745000,
-   5996667000
+   7287745000
   ],
   "code": "6094",
-  "doc_id": "S100XCVT",
-  "employees": 1051,
+  "doc_id": "S100ZQ1R",
+  "employees": 1097,
   "employees_history": [
+   1097,
    1051,
    1015,
    1054,
-   478,
-   459
+   478
   ],
-  "eps": 15.85,
+  "eps": 73.95,
   "eps_history": [
+   73.95,
    15.85,
    -179.75,
    440.22,
-   76.34,
-   34.51
+   76.34
   ],
-  "equity": 12143118000,
+  "equity": 13722663000,
   "equity_history": [
+   13722663000,
    12143118000,
    16951896000,
    20313082000,
-   10042915000,
-   7856549000
+   10042915000
   ],
-  "equity_ratio": 0.261,
+  "equity_ratio": 0.331,
   "equity_ratio_history": [
+   0.331,
    0.261,
    0.304,
    0.364,
-   0.344,
-   0.331
+   0.344
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -1022615000,
+  "free_cash_flow": -1320679000,
   "industry": "サービス業",
-  "investing_cf": -986029000,
+  "investing_cf": -2545115000,
   "investing_cf_history": [
+   -2545115000,
    -986029000,
    244787000,
    10248451000,
-   -572861000,
-   -1344732000
+   -572861000
   ],
   "name": "株式会社フリークアウト・ホールディングス",
   "name_en": "FreakOut Holdings, inc.",
-  "net_income": 275472000,
-  "net_income_growth": null,
+  "net_income": 1284931000,
+  "net_income_growth": 3.6645,
   "net_income_history": [
+   1284931000,
    275472000,
    -3190273000,
    7870220000,
-   1364745000,
-   580465000
+   1364745000
   ],
-  "net_margin": 0.0055,
-  "operating_cf": -36586000,
+  "net_margin": 0.0227,
+  "operating_cf": 1224436000,
   "operating_cf_history": [
+   1224436000,
    -36586000,
    -2699891000,
    2461443000,
-   877166000,
-   1902507000
+   877166000
   ],
-  "operating_income": 96515000,
+  "operating_income": 853593000,
   "operating_income_history": [
-   96515000,
-   1658000
+   853593000,
+   96515000
   ],
-  "operating_margin": 0.0019,
-  "ordinary_income": 564554000,
+  "operating_margin": 0.0151,
+  "ordinary_income": 1836684000,
   "ordinary_income_history": [
+   1836684000,
    564554000,
    366899000,
    2338170000,
-   2709925000,
-   1112391000
+   2709925000
   ],
-  "pe_at_fy_end": 33.12,
+  "pe_at_fy_end": 6.95,
   "pe_at_fy_end_history": [
+   6.95,
    33.12,
    -3.85,
    2.14,
-   16.99,
-   58.71
+   16.99
   ],
-  "period_end": "2025-09-30",
-  "revenue": 50323355000,
-  "revenue_cagr_4y": 0.1428,
-  "revenue_growth": -0.0268,
+  "period_end": "2026-09-30",
+  "revenue": 56703533000,
+  "revenue_cagr_4y": 0.1829,
+  "revenue_growth": 0.1268,
   "revenue_history": [
+   56703533000,
    50323355000,
    51711413000,
    30604370000,
-   28965063000,
-   29499898000
+   28965063000
   ],
-  "roe": 0.024,
+  "roe": 0.115,
   "roe_history": [
+   0.115,
    0.024,
    -0.22,
    0.633,
-   0.178,
-   0.104
+   0.178
   ],
-  "total_assets": 40210208000,
+  "total_assets": 35811796000,
   "total_assets_history": [
+   35811796000,
    40210208000,
    41617287000,
    44886387000,
-   24734660000,
-   20534755000
+   24734660000
   ]
  },
  {
@@ -287484,131 +287569,131 @@
   ]
  },
  {
-  "cash": 12112000000,
+  "cash": 12842000000,
   "cash_history": [
+   12842000000,
    12112000000,
    9647000000,
    12453000000,
-   8954000000,
-   8771000000
+   8954000000
   ],
   "code": "6191",
-  "dividend_per_share": 10,
+  "dividend_per_share": 160,
   "dividend_per_share_history": [
-   10,
+   160,
    10,
    10,
    10,
    10
   ],
-  "doc_id": "S100XCN2",
-  "employees": 439,
+  "doc_id": "S100ZQ6H",
+  "employees": 1249,
   "employees_history": [
-   439
+   1249
   ],
-  "eps": 79.47,
+  "eps": 66.6,
   "eps_history": [
+   66.6,
    79.47,
    89.97,
    57.32,
-   77.38,
-   112.15
+   77.38
   ],
-  "equity": 15250000000,
+  "equity": 14358000000,
   "equity_history": [
+   14358000000,
    15250000000,
    13728000000,
    12340000000,
-   9185000000,
-   7475000000
+   9185000000
   ],
-  "equity_ratio": 0.474,
+  "equity_ratio": 0.379,
   "equity_ratio_history": [
+   0.379,
    0.474,
    0.477,
    0.403,
-   0.381,
-   0.35
+   0.381
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": 3196000000,
+  "free_cash_flow": 1951000000,
   "industry": "サービス業",
-  "investing_cf": -1353000000,
+  "investing_cf": -2174000000,
   "investing_cf_history": [
+   -2174000000,
    -1353000000,
    -3629000000,
    -583000000,
-   -952000000,
-   -1715000000
+   -952000000
   ],
   "name": "株式会社エアトリ",
   "name_en": "AirTrip Corp.",
-  "net_income": 1779000000,
-  "net_income_growth": -0.1162,
+  "net_income": 1477000000,
+  "net_income_growth": -0.1698,
   "net_income_history": [
+   1477000000,
    1779000000,
    2013000000,
    1274000000,
-   1712000000,
-   2372000000
+   1712000000
   ],
-  "net_margin": 0.0633,
-  "operating_cf": 4549000000,
+  "net_margin": 0.0391,
+  "operating_cf": 4125000000,
   "operating_cf_history": [
+   4125000000,
    4549000000,
    2271000000,
    4117000000,
-   2807000000,
-   3630000000
+   2807000000
   ],
-  "operating_income": 3099000000,
+  "operating_income": 2740000000,
   "operating_income_history": [
-   3099000000,
-   2368000000
+   2740000000,
+   3099000000
   ],
-  "operating_margin": 0.1103,
-  "payout_ratio": 0.179,
+  "operating_margin": 0.0726,
+  "payout_ratio": 15.701,
   "payout_ratio_history": [
+   15.701,
    0.179,
    0.111,
    0.08,
-   0.248,
-   0.104
+   0.248
   ],
-  "pe_at_fy_end": 12.3,
+  "pe_at_fy_end": 21.3,
   "pe_at_fy_end_history": [
+   21.3,
    12.3,
    13.5,
    37.1,
-   36.8,
-   39.2
+   36.8
   ],
-  "period_end": "2025-09-30",
-  "revenue": 28104000000,
-  "revenue_cagr_4y": 0.1253,
-  "revenue_growth": 0.0577,
+  "period_end": "2026-09-30",
+  "revenue": 37733000000,
+  "revenue_cagr_4y": 0.2909,
+  "revenue_growth": 0.3426,
   "revenue_history": [
+   37733000000,
    28104000000,
    26571000000,
    23386000000,
-   13589000000,
-   17524000000
+   13589000000
   ],
-  "roe": 0.123,
+  "roe": 0.1,
   "roe_history": [
+   0.1,
    0.123,
    0.155,
    0.118,
-   0.206,
-   0.502
+   0.206
   ],
-  "total_assets": 32147000000,
+  "total_assets": 37875000000,
   "total_assets_history": [
+   37875000000,
    32147000000,
    28803000000,
    30586000000,
-   24135000000,
-   21373000000
+   24135000000
   ]
  },
  {
@@ -289248,11 +289333,130 @@
   ]
  },
  {
+  "bps": 294.5,
+  "bps_history": [
+   294.5,
+   194.62,
+   -174.1,
+   -36753.09,
+   -32121.72
+  ],
+  "cash": 1129613000,
+  "cash_history": [
+   1129613000,
+   1279198000,
+   725995000,
+   618105000,
+   605099000
+  ],
   "code": "621A",
+  "doc_id": "S100ZOJP",
+  "employees": 28,
+  "employees_history": [
+   28,
+   28,
+   28,
+   27,
+   25
+  ],
+  "eps": 83.02,
+  "eps_history": [
+   83.02,
+   108.35,
+   9.67,
+   -4631.37,
+   -12504.43
+  ],
+  "equity": 1224815000,
+  "equity_history": [
+   1224815000,
+   789946000,
+   350145000,
+   310895000,
+   404889000
+  ],
+  "equity_ratio": 0.626,
+  "equity_ratio_history": [
+   0.626,
+   0.553,
+   0.435,
+   0.456,
+   0.6
+  ],
   "fiscal_year_end": "9月30日",
+  "free_cash_flow": -243109000,
   "industry": "情報・通信業",
+  "investing_cf": -717165000,
+  "investing_cf_history": [
+   -717165000,
+   -21019000,
+   null,
+   -2205000,
+   -4242000
+  ],
   "name": "株式会社オーディオストック",
-  "name_en": "Audiostock Inc."
+  "name_en": "Audiostock Inc.",
+  "net_income": 337348000,
+  "net_income_growth": -0.233,
+  "net_income_history": [
+   337348000,
+   439801000,
+   39249000,
+   -93993000,
+   -243843000
+  ],
+  "net_margin": 0.1892,
+  "operating_cf": 474056000,
+  "operating_cf_history": [
+   474056000,
+   590274000,
+   116831000,
+   24291000,
+   -180156000
+  ],
+  "operating_income": 452983000,
+  "operating_income_history": [
+   452983000,
+   380807000
+  ],
+  "operating_margin": 0.2541,
+  "ordinary_income": 445254000,
+  "ordinary_income_history": [
+   445254000,
+   377478000,
+   39846000,
+   -88406000,
+   -241255000
+  ],
+  "pe_at_fy_end": 18.4,
+  "pe_at_fy_end_history": [
+   18.4
+  ],
+  "period_end": "2026-09-30",
+  "revenue": 1782919000,
+  "revenue_cagr_4y": 0.4358,
+  "revenue_growth": 0.1831,
+  "revenue_history": [
+   1782919000,
+   1507028000,
+   887615000,
+   576422000,
+   419524000
+  ],
+  "roe": 0.335,
+  "roe_history": [
+   0.335,
+   0.772,
+   0.119
+  ],
+  "total_assets": 1956967000,
+  "total_assets_history": [
+   1956967000,
+   1428868000,
+   804464000,
+   681876000,
+   674310000
+  ]
  },
  {
   "bps": 2427.45,
@@ -337019,11 +337223,138 @@
   ]
  },
  {
+  "bps": 260.43,
+  "bps_history": [
+   260.43,
+   215.3,
+   173.76,
+   149.25,
+   129.91
+  ],
+  "cash": 605595000,
+  "cash_history": [
+   605595000,
+   552952000,
+   431765000
+  ],
   "code": "680A",
+  "dividend_per_share": 10.5,
+  "dividend_per_share_history": [
+   10.5,
+   8.0,
+   5.0,
+   4.0,
+   2.0
+  ],
+  "doc_id": "S100ZPY0",
+  "employees": 36,
+  "employees_history": [
+   36,
+   29,
+   30,
+   27,
+   25
+  ],
+  "eps": 53.13,
+  "eps_history": [
+   53.13,
+   44.23,
+   28.51,
+   21.33,
+   10.04
+  ],
+  "equity": 731811000,
+  "equity_history": [
+   731811000,
+   604986000,
+   484791000,
+   416396000,
+   362456000
+  ],
+  "equity_ratio": 0.875,
+  "equity_ratio_history": [
+   0.875,
+   0.849,
+   0.853,
+   0.823,
+   0.836
+  ],
   "fiscal_year_end": "9月30日",
+  "free_cash_flow": 91686000,
   "industry": "電気機器",
+  "investing_cf": -82315000,
+  "investing_cf_history": [
+   -82315000,
+   -4318000,
+   -2358000
+  ],
   "name": "パイフォトニクス株式会社",
-  "name_en": "Pi PHOTONICS, INC."
+  "name_en": "Pi PHOTONICS, INC.",
+  "net_income": 149305000,
+  "net_income_growth": 0.2027,
+  "net_income_history": [
+   149305000,
+   124145000,
+   79554000,
+   59520000,
+   28000000
+  ],
+  "net_margin": 0.2709,
+  "operating_cf": 174001000,
+  "operating_cf_history": [
+   174001000,
+   145920000,
+   80309000
+  ],
+  "operating_income": 209807000,
+  "operating_income_history": [
+   209807000,
+   164872000
+  ],
+  "operating_margin": 0.3807,
+  "ordinary_income": 207230000,
+  "ordinary_income_history": [
+   207230000,
+   169923000,
+   106664000,
+   91483000,
+   35224000
+  ],
+  "payout_ratio": 0.198,
+  "payout_ratio_history": [
+   0.198,
+   0.181,
+   0.175,
+   0.188,
+   0.199
+  ],
+  "period_end": "2026-09-30",
+  "revenue": 551175000,
+  "revenue_cagr_4y": 0.2707,
+  "revenue_growth": 0.17,
+  "revenue_history": [
+   551175000,
+   471108000,
+   359759000,
+   283342000,
+   211418000
+  ],
+  "roe": 0.223,
+  "roe_history": [
+   0.223,
+   0.228,
+   0.177,
+   0.153,
+   0.08
+  ],
+  "total_assets": 836577000,
+  "total_assets_history": [
+   836577000,
+   712712000,
+   568011000,
+   506049000,
+   433554000
+  ]
  },
  {
   "bps": 2361.8,
@@ -481492,127 +481823,129 @@
   ]
  },
  {
-  "bps": 185.46,
+  "bps": 200.75,
   "bps_history": [
+   200.75,
    185.46,
    174.91,
    186.93,
-   198.51,
-   87.75
+   198.51
   ],
-  "cash": 2059541000,
+  "cash": 1550845000,
   "cash_history": [
+   1550845000,
    2059541000,
    2274249000,
    2401060000,
-   2740969000,
-   827069000
+   2740969000
   ],
   "code": "9212",
-  "doc_id": "S100XC32",
-  "employees": 50,
+  "doc_id": "S100ZQ05",
+  "employees": 61,
   "employees_history": [
+   61,
    50,
    47,
    43,
-   35,
-   30
+   35
   ],
-  "eps": 11.27,
+  "eps": 15.59,
   "eps_history": [
+   15.59,
    11.27,
    -11.87,
    -9.97,
-   -22.33,
-   -8.67
+   -22.33
   ],
-  "equity": 2106117000,
+  "equity": 2280607000,
   "equity_history": [
+   2280607000,
    2106117000,
    1975121000,
    2110488000,
-   2217772000,
-   800711000
+   2217772000
   ],
-  "equity_ratio": 0.71,
+  "equity_ratio": 0.741,
   "equity_ratio_history": [
+   0.741,
    0.71,
    0.722,
    0.789,
-   0.655,
-   0.711
+   0.655
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -205393000,
+  "free_cash_flow": -395236000,
   "industry": "サービス業",
-  "investing_cf": -156002000,
+  "investing_cf": -854868000,
   "investing_cf_history": [
+   -854868000,
    -156002000,
    -81333000,
    -13410000,
-   -36477000,
-   -26145000
+   -36477000
   ],
   "name": "Ｇｒｅｅｎ　Ｅａｒｔｈ　Ｉｎｓｔｉｔｕｔｅ株式会社",
   "name_en": "Green Earth Institute Co., Ltd.",
-  "net_income": 127324000,
-  "net_income_growth": null,
+  "net_income": 177108000,
+  "net_income_growth": 0.391,
   "net_income_history": [
+   177108000,
    127324000,
    -133881000,
    -112215000,
-   -234324000,
-   -74135000
+   -234324000
   ],
-  "net_margin": 0.1184,
-  "operating_cf": -49391000,
+  "net_margin": 0.1699,
+  "operating_cf": 459632000,
   "operating_cf_history": [
+   459632000,
    -49391000,
    3378000,
    -321199000,
-   337564000,
-   -205153000
+   337564000
   ],
-  "operating_income": -4202000,
+  "operating_income": -314887000,
   "operating_income_history": [
-   -4202000,
-   -148793000
+   -314887000,
+   -4202000
   ],
-  "operating_margin": -0.0039,
-  "ordinary_income": 156990000,
+  "operating_margin": -0.3021,
+  "ordinary_income": 207560000,
   "ordinary_income_history": [
+   207560000,
    156990000,
    -138087000,
    -108156000,
-   -113873000,
-   -63779000
+   -113873000
   ],
-  "pe_at_fy_end": 35.6,
+  "pe_at_fy_end": 17.7,
   "pe_at_fy_end_history": [
+   17.7,
    35.6
   ],
-  "period_end": "2025-09-30",
-  "revenue": 1075413000,
-  "revenue_cagr_4y": 0.2095,
-  "revenue_growth": 0.0727,
+  "period_end": "2026-09-30",
+  "revenue": 1042445000,
+  "revenue_cagr_4y": 0.1553,
+  "revenue_growth": -0.0307,
   "revenue_history": [
+   1042445000,
    1075413000,
    1002540000,
    897422000,
-   585161000,
-   502559000
+   585161000
   ],
-  "roe": 0.062,
+  "roe": 0.081,
   "roe_history": [
+   0.081,
    0.062
   ],
-  "total_assets": 2967492000,
+  "total_assets": 3077870000,
   "total_assets_history": [
+   3077870000,
    2967492000,
    2736290000,
    2672098000,
-   3384306000,
-   1125905000
+   3384306000
   ]
  },
  {
@@ -482604,91 +482937,100 @@
   ]
  },
  {
-  "bps": 574.13,
+  "bps": null,
   "bps_history": [
+   null,
    574.13,
    518.36
   ],
-  "cash": 1061305000,
+  "cash": null,
   "cash_history": [
+   null,
    1061305000,
    1204485000
   ],
   "code": "9225",
-  "doc_id": "S100XC8K",
-  "employees": 72,
+  "doc_id": "S100ZQ48",
+  "employees": null,
   "employees_history": [
+   null,
    72,
    63
   ],
-  "eps": 72.55,
+  "eps": null,
   "eps_history": [
+   null,
    72.55,
    83.75
   ],
-  "equity": 1147511000,
+  "equity": null,
   "equity_history": [
+   null,
    1147511000,
    1061121000
   ],
-  "equity_ratio": 0.748,
+  "equity_ratio": null,
   "equity_ratio_history": [
+   null,
    0.748,
    0.717
   ],
   "fiscal_year_end": "9月末日",
-  "free_cash_flow": -16460000,
+  "free_cash_flow": null,
   "industry": "サービス業",
-  "investing_cf": -47905000,
+  "investing_cf": null,
   "investing_cf_history": [
+   null,
    -47905000,
    -17854000
   ],
   "name": "ブリッジコンサルティンググループ株式会社",
   "name_en": "Bridge Consulting Group Inc.",
-  "net_income": 147560000,
-  "net_income_growth": -0.1314,
+  "net_income": null,
+  "net_income_growth": null,
   "net_income_history": [
+   null,
    147560000,
    169877000
   ],
-  "net_margin": 0.0659,
-  "operating_cf": 31445000,
+  "net_margin": null,
+  "operating_cf": null,
   "operating_cf_history": [
+   null,
    31445000,
    185973000
   ],
-  "operating_income": 202618000,
-  "operating_income_history": [
-   202618000,
-   231210000
-  ],
-  "operating_margin": 0.0905,
-  "ordinary_income": 204628000,
+  "operating_margin": null,
+  "ordinary_income": null,
   "ordinary_income_history": [
+   null,
    204628000,
    231350000
   ],
-  "pe_at_fy_end": 18.64,
+  "pe_at_fy_end": null,
   "pe_at_fy_end_history": [
+   null,
    18.64,
    15.89
   ],
-  "period_end": "2025-09-30",
-  "revenue": 2239359000,
+  "period_end": "2026-09-30",
+  "revenue": null,
   "revenue_cagr_4y": null,
-  "revenue_growth": 0.1098,
+  "revenue_growth": null,
   "revenue_history": [
+   null,
    2239359000,
    2017730000
   ],
-  "roe": 0.134,
+  "roe": null,
   "roe_history": [
+   null,
    0.134,
    0.16
   ],
-  "total_assets": 1533068000,
+  "total_assets": null,
   "total_assets_history": [
+   null,
    1533068000,
    1476102000
   ]
@@ -483931,104 +484273,118 @@
   ]
  },
  {
-  "bps": 501.24,
+  "bps": 536.05,
   "bps_history": [
+   536.05,
    501.24,
    425.95,
    478.3
   ],
-  "cash": 1466498000,
+  "cash": 1500647000,
   "cash_history": [
+   1500647000,
    1466498000,
    1564035000,
    1237649000
   ],
   "code": "9244",
-  "doc_id": "S100XCIW",
-  "employees": 55,
+  "doc_id": "S100ZQ16",
+  "employees": 61,
   "employees_history": [
+   61,
    55,
    61,
    68
   ],
-  "eps": 75.7,
+  "eps": 38.87,
   "eps_history": [
+   38.87,
    75.7,
    -52.14,
    35.33
   ],
-  "equity": 778849000,
+  "equity": 832746000,
   "equity_history": [
+   832746000,
    778849000,
    625576000,
    691602000
   ],
-  "equity_ratio": 0.32,
+  "equity_ratio": 0.354,
   "equity_ratio_history": [
+   0.354,
    0.32,
    0.265,
    0.351
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 247537000,
+  "free_cash_flow": 54541000,
   "industry": "サービス業",
-  "investing_cf": 16406000,
+  "investing_cf": -41159000,
   "investing_cf_history": [
+   -41159000,
    16406000,
    -175262000,
    -101100000
   ],
   "name": "株式会社デジタリフト",
   "name_en": "",
-  "net_income": 108128000,
-  "net_income_growth": null,
+  "net_income": 55715000,
+  "net_income_growth": -0.4847,
   "net_income_history": [
+   55715000,
    108128000,
    -74080000,
    52860000
   ],
-  "net_margin": 0.031,
-  "operating_cf": 231131000,
+  "net_margin": 0.0175,
+  "operating_cf": 95700000,
   "operating_cf_history": [
+   95700000,
    231131000,
    -8959000,
    83241000
   ],
-  "operating_income": 187494000,
+  "operating_income": 121838000,
   "operating_income_history": [
-   187494000,
-   33861000
+   121838000,
+   187494000
   ],
-  "operating_margin": 0.0537,
-  "ordinary_income": 185825000,
+  "operating_margin": 0.0382,
+  "ordinary_income": 112518000,
   "ordinary_income_history": [
+   112518000,
    185825000,
    -48412000,
    108982000
   ],
-  "pe_at_fy_end": 13.25,
+  "pe_at_fy_end": 31.93,
   "pe_at_fy_end_history": [
+   31.93,
    13.25,
    null,
    27.34
   ],
-  "period_end": "2025-09-30",
-  "revenue": 3490010000,
+  "period_end": "2026-09-30",
+  "revenue": 3191567000,
   "revenue_cagr_4y": null,
-  "revenue_growth": 0.0493,
+  "revenue_growth": -0.0855,
   "revenue_history": [
+   3191567000,
    3490010000,
    3326038000,
    3560973000
   ],
-  "roe": 0.163,
+  "roe": 0.075,
   "roe_history": [
+   0.075,
    0.163,
    null,
    0.078
   ],
-  "total_assets": 2243179000,
+  "total_assets": 2186966000,
   "total_assets_history": [
+   2186966000,
    2243179000,
    2286725000,
    1927100000
@@ -484443,62 +484799,70 @@
   ]
  },
  {
-  "bps": 2387.32,
+  "bps": 2449.99,
   "bps_history": [
+   2449.99,
    2387.32,
    2236.66,
    2325.12,
    2242.31
   ],
-  "cash": 7532000000,
+  "cash": 9433000000,
   "cash_history": [
+   9433000000,
    7532000000,
    8192000000,
    7031000000,
    7413000000
   ],
   "code": "9248",
-  "dividend_per_share": 62.0,
+  "dividend_per_share": 60.0,
   "dividend_per_share_history": [
+   60.0,
    62.0,
    60.0,
    70.0,
    66.0
   ],
-  "doc_id": "S100XBUH",
-  "employees": 2150,
+  "doc_id": "S100ZQ5U",
+  "employees": 2122,
   "employees_history": [
+   2122,
    2150,
    2102,
    2036,
    1760
   ],
-  "eps": 176.75,
+  "eps": 108.72,
   "eps_history": [
+   108.72,
    176.75,
    -21.3,
    134.74,
    261.95
   ],
-  "equity": 20912000000,
+  "equity": 21973000000,
   "equity_history": [
+   21973000000,
    20912000000,
    20152000000,
    20698000000,
    19839000000
   ],
-  "equity_ratio": 0.507,
+  "equity_ratio": 0.528,
   "equity_ratio_history": [
+   0.528,
    0.507,
    0.539,
    0.569,
    0.59
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -1777000000,
+  "free_cash_flow": 3882000000,
   "industry": "サービス業",
-  "investing_cf": -635000000,
+  "investing_cf": -382000000,
   "investing_cf_history": [
+   -382000000,
    -635000000,
    -816000000,
    -2985000000,
@@ -484506,68 +484870,76 @@
   ],
   "name": "人・夢・技術グループ株式会社",
   "name_en": "People, Dreams & Technologies Group Co., Ltd.",
-  "net_income": 1564000000,
-  "net_income_growth": null,
+  "net_income": 963000000,
+  "net_income_growth": -0.3843,
   "net_income_history": [
+   963000000,
    1564000000,
    -190000000,
    1203000000,
    2333000000
   ],
-  "net_margin": 0.034,
-  "operating_cf": -1142000000,
+  "net_margin": 0.0219,
+  "operating_cf": 4264000000,
   "operating_cf_history": [
+   4264000000,
    -1142000000,
    983000000,
    1428000000,
    -1226000000
   ],
-  "operating_income": 2683000000,
+  "operating_income": 2187000000,
   "operating_income_history": [
-   2683000000,
-   1790000000
+   2187000000,
+   2683000000
   ],
-  "operating_margin": 0.0583,
-  "ordinary_income": 2708000000,
+  "operating_margin": 0.0498,
+  "ordinary_income": 2325000000,
   "ordinary_income_history": [
+   2325000000,
    2708000000,
    1756000000,
    3200000000,
    3891000000
   ],
-  "payout_ratio": 1.224,
+  "payout_ratio": 0.543,
   "payout_ratio_history": [
+   0.543,
    1.224,
    1.142,
    0.471,
    0.758
   ],
-  "pe_at_fy_end": 9.8,
+  "pe_at_fy_end": 14.88,
   "pe_at_fy_end_history": [
+   14.88,
    9.8,
    null,
    12.22,
    9.68
   ],
-  "period_end": "2025-09-30",
-  "revenue": 45984000000,
-  "revenue_cagr_4y": null,
-  "revenue_growth": 0.155,
+  "period_end": "2026-09-30",
+  "revenue": 43901000000,
+  "revenue_cagr_4y": 0.0395,
+  "revenue_growth": -0.0453,
   "revenue_history": [
+   43901000000,
    45984000000,
    39814000000,
    39812000000,
    37604000000
   ],
-  "roe": 0.0764,
+  "roe": 0.045,
   "roe_history": [
+   0.045,
    0.0764,
    -0.0094,
    0.0596,
    0.1182
   ],
-  "total_assets": 41145000000,
+  "total_assets": 41535000000,
   "total_assets_history": [
+   41535000000,
    41145000000,
    37317000000,
    36241000000,
@@ -489864,133 +490236,134 @@
   ]
  },
  {
-  "bps": 629.11,
+  "bps": 633.83,
   "bps_history": [
+   633.83,
    629.11,
    673.87,
    654.15,
-   314.58,
-   235.04
+   314.58
   ],
-  "cash": 868031000,
+  "cash": 759949000,
   "cash_history": [
+   759949000,
    868031000,
    581996000,
    1077216000,
-   600639000,
-   584633000
+   600639000
   ],
   "code": "9330",
-  "doc_id": "S100XCV7",
-  "employees": 141,
+  "doc_id": "S100ZQ7A",
+  "employees": 128,
   "employees_history": [
+   128,
    141,
    133,
    134,
-   127,
-   120
+   127
   ],
-  "eps": -44.63,
+  "eps": 4.86,
   "eps_history": [
+   4.86,
    -44.63,
    19.63,
    74.1,
-   79.55,
-   31.51
+   79.55
   ],
-  "equity": 901807000,
+  "equity": 908947000,
   "equity_history": [
+   908947000,
    901807000,
    955983000,
    927453000,
-   314576000,
-   235044000
+   314576000
   ],
-  "equity_ratio": 0.688,
+  "equity_ratio": 0.743,
   "equity_ratio_history": [
+   0.743,
    0.688,
    0.74,
    0.634,
-   0.324,
-   0.254
+   0.324
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 201337000,
+  "free_cash_flow": -47213000,
   "industry": "サービス業",
-  "investing_cf": -24927000,
+  "investing_cf": -4069000,
   "investing_cf_history": [
+   -4069000,
    -24927000,
    80326000,
    -5180000,
-   -7867000,
-   -14351000
+   -7867000
   ],
   "name": "株式会社揚羽",
   "name_en": "AGEHA Inc.",
-  "net_income": -63649000,
-  "net_income_growth": -3.2862,
+  "net_income": 6973000,
+  "net_income_growth": null,
   "net_income_history": [
+   6973000,
    -63649000,
    27841000,
    74905000,
-   79545000,
-   31507000
+   79545000
   ],
-  "net_margin": -0.0411,
-  "operating_cf": 226264000,
+  "net_margin": 0.0042,
+  "operating_cf": -43144000,
   "operating_cf_history": [
+   -43144000,
    226264000,
    -347477000,
    49220000,
-   146274000,
-   86207000
+   146274000
   ],
-  "operating_income": -73617000,
+  "operating_income": 4210000,
   "operating_income_history": [
-   -73617000,
-   1959000
+   4210000,
+   -73617000
   ],
-  "operating_margin": -0.0476,
-  "ordinary_income": -76033000,
+  "operating_margin": 0.0025,
+  "ordinary_income": 4419000,
   "ordinary_income_history": [
+   4419000,
    -76033000,
    42769000,
    112590000,
-   110175000,
-   49721000
+   110175000
   ],
-  "pe_at_fy_end": null,
+  "pe_at_fy_end": 181.73,
   "pe_at_fy_end_history": [
+   181.73,
    null,
    40.55,
    19.57
   ],
-  "period_end": "2025-09-30",
-  "revenue": 1547053000,
-  "revenue_cagr_4y": 0.0728,
-  "revenue_growth": -0.0089,
+  "period_end": "2026-09-30",
+  "revenue": 1674569000,
+  "revenue_cagr_4y": 0.0461,
+  "revenue_growth": 0.0824,
   "revenue_history": [
+   1674569000,
    1547053000,
    1560997000,
    1736902000,
-   1398556000,
-   1167906000
+   1398556000
   ],
-  "roe": null,
+  "roe": 0.008,
   "roe_history": [
+   0.008,
    null,
    0.03,
    0.121,
-   0.289,
-   0.144
+   0.289
   ],
-  "total_assets": 1310180000,
+  "total_assets": 1224117000,
   "total_assets_history": [
+   1224117000,
    1310180000,
    1292551000,
    1462226000,
-   972378000,
-   924789000
+   972378000
   ]
  },
  {
@@ -494011,142 +494384,145 @@
   ]
  },
  {
-  "bps": 499.82,
+  "bps": 432.57,
   "bps_history": [
+   432.57,
    499.82,
    473.9,
    453.26,
-   468.0,
-   501.52
+   468.0
   ],
-  "cash": 1991198000,
+  "cash": 1470067000,
   "cash_history": [
+   1470067000,
    1991198000,
    1912284000,
    1620054000,
-   1460110000,
-   1609958000
+   1460110000
   ],
   "code": "9376",
-  "dividend_per_share": 31,
+  "dividend_per_share": 50,
   "dividend_per_share_history": [
+   50,
    31,
    12
   ],
-  "doc_id": "S100XCUO",
-  "employees": 93,
+  "doc_id": "S100ZQ2I",
+  "employees": 97,
   "employees_history": [
+   97,
    93,
    83,
    73,
-   79,
-   90
+   79
   ],
-  "eps": 30.87,
+  "eps": -12.57,
   "eps_history": [
+   -12.57,
    30.87,
    32.67,
    -15.17,
-   -33.53,
-   -33.6
+   -33.53
   ],
-  "equity": 1844340000,
+  "equity": 1596167000,
   "equity_history": [
+   1596167000,
    1844340000,
    1748670000,
    1672513000,
-   1726912000,
-   1850612000
+   1726912000
   ],
-  "equity_ratio": 0.573,
+  "equity_ratio": 0.498,
   "equity_ratio_history": [
+   0.498,
    0.573,
    0.597,
    0.637,
-   0.78,
-   0.882
+   0.78
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 130374000,
+  "free_cash_flow": -341061000,
   "industry": "サービス業",
-  "investing_cf": -18798000,
+  "investing_cf": -410896000,
   "investing_cf_history": [
+   -410896000,
    -18798000,
    -36722000,
    -233000,
-   -200000,
-   95792000
+   -200000
   ],
   "name": "株式会社ユーラシア旅行社",
   "name_en": "EURASIA TRAVEL Co.,Ltd",
-  "net_income": 113905000,
-  "net_income_growth": -0.0553,
+  "net_income": -46395000,
+  "net_income_growth": -1.4073,
   "net_income_history": [
+   -46395000,
    113905000,
    120567000,
    -55961000,
-   -123736000,
-   -124001000
+   -123736000
   ],
-  "net_margin": 0.0238,
-  "operating_cf": 149172000,
+  "net_margin": -0.0081,
+  "operating_cf": 69835000,
   "operating_cf_history": [
+   69835000,
    149172000,
    349745000,
    145807000,
-   -149628000,
-   -39117000
+   -149628000
   ],
-  "operating_income": 115107000,
+  "operating_income": -41243000,
   "operating_income_history": [
-   115107000,
-   106885000
+   -41243000,
+   115107000
   ],
-  "operating_margin": 0.024,
-  "ordinary_income": 123861000,
+  "operating_margin": -0.0072,
+  "ordinary_income": -49398000,
   "ordinary_income_history": [
+   -49398000,
    123861000,
    120399000,
    -54510000,
-   -105146000,
-   -108989000
+   -105146000
   ],
-  "payout_ratio": 0.93,
+  "payout_ratio": null,
   "payout_ratio_history": [
+   null,
    0.93,
    0.389
   ],
-  "pe_at_fy_end": 23.4,
+  "pe_at_fy_end": null,
   "pe_at_fy_end_history": [
+   null,
    23.4,
    15.3
   ],
-  "period_end": "2025-09-30",
-  "revenue": 4787696000,
-  "revenue_cagr_4y": 1.1493,
-  "revenue_growth": 0.0412,
+  "period_end": "2026-09-30",
+  "revenue": 5733235000,
+  "revenue_cagr_4y": 0.8383,
+  "revenue_growth": 0.1975,
   "revenue_history": [
+   5733235000,
    4787696000,
    4598284000,
    2945414000,
-   502053000,
-   224355000
+   502053000
   ],
-  "roe": 0.063,
+  "roe": -0.027,
   "roe_history": [
+   -0.027,
    0.063,
    0.07,
    -0.033,
-   -0.069,
-   -0.065
+   -0.069
   ],
-  "total_assets": 3219014000,
+  "total_assets": 3204774000,
   "total_assets_history": [
+   3204774000,
    3219014000,
    2931355000,
    2625439000,
-   2214806000,
-   2097030000
+   2214806000
   ]
  },
  {
@@ -505012,143 +505388,146 @@
   ]
  },
  {
-  "bps": 172.39,
+  "bps": 209.58,
   "bps_history": [
+   209.58,
    172.39,
    154.27,
    91.07,
-   49.99,
-   50.71
+   49.99
   ],
-  "cash": 3179859000,
+  "cash": 3877965000,
   "cash_history": [
+   3877965000,
    3179859000,
    3102251000,
    2252286000,
-   1393217000,
-   1688096000
+   1393217000
   ],
   "code": "9564",
-  "dividend_per_share": 7.5,
+  "dividend_per_share": 11.0,
   "dividend_per_share_history": [
+   11.0,
    7.5,
    12
   ],
-  "doc_id": "S100XDAL",
-  "employees": 264,
+  "doc_id": "S100ZQB2",
+  "employees": 285,
   "employees_history": [
+   285,
    264,
    229,
    193,
-   180,
-   168
+   180
   ],
-  "eps": 30.17,
+  "eps": 39.85,
   "eps_history": [
+   39.85,
    30.17,
    26.41,
    17.43,
-   18.11,
-   11.72
+   18.11
   ],
-  "equity": 3799104000,
+  "equity": 4660236000,
   "equity_history": [
+   4660236000,
    3799104000,
    3371691000,
    1704741000,
-   802968000,
-   914797000
+   802968000
   ],
-  "equity_ratio": 0.6632,
+  "equity_ratio": 0.7018,
   "equity_ratio_history": [
+   0.7018,
    0.6632,
    0.6638,
    0.5164,
-   0.3581,
-   0.3509
+   0.3581
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": 230688000,
+  "free_cash_flow": 899458000,
   "industry": "サービス業",
-  "investing_cf": -789468000,
+  "investing_cf": -89736000,
   "investing_cf_history": [
+   -89736000,
    -789468000,
    -794551000,
    -178045000,
-   2749000,
-   -63187000
+   2749000
   ],
   "name": "株式会社ＦＣＥ",
   "name_en": "FCE Inc.",
-  "net_income": 662663000,
-  "net_income_growth": 0.3191,
+  "net_income": 879626000,
+  "net_income_growth": 0.3274,
   "net_income_history": [
+   879626000,
    662663000,
    502368000,
    318962000,
-   299190000,
-   211208000
+   299190000
   ],
-  "net_margin": 0.1086,
-  "operating_cf": 1020156000,
+  "net_margin": 0.1266,
+  "operating_cf": 989194000,
   "operating_cf_history": [
+   989194000,
    1020156000,
    528513000,
    501561000,
-   180714000,
-   575579000
+   180714000
   ],
-  "operating_income": 912411000,
+  "operating_income": 1130023000,
   "operating_income_history": [
-   912411000,
-   721931000
+   1130023000,
+   912411000
   ],
-  "operating_margin": 0.1496,
-  "ordinary_income": 925087000,
+  "operating_margin": 0.1626,
+  "ordinary_income": 1160803000,
   "ordinary_income_history": [
+   1160803000,
    925087000,
    706977000,
    575561000,
-   454844000,
-   324176000
+   454844000
   ],
-  "payout_ratio": 0.2465,
+  "payout_ratio": 0.2777,
   "payout_ratio_history": [
+   0.2777,
    0.2465,
    0.083
   ],
-  "pe_at_fy_end": 23.93,
+  "pe_at_fy_end": 13.67,
   "pe_at_fy_end_history": [
+   13.67,
    23.93,
    16.94,
    18.16
   ],
-  "period_end": "2025-09-30",
-  "revenue": 6099848000,
-  "revenue_cagr_4y": 0.1471,
-  "revenue_growth": 0.2185,
+  "period_end": "2026-09-30",
+  "revenue": 6950639000,
+  "revenue_cagr_4y": 0.1666,
+  "revenue_growth": 0.1395,
   "revenue_history": [
+   6950639000,
    6099848000,
    5006229000,
    4174316000,
-   3753203000,
-   3522765000
+   3753203000
   ],
-  "roe": 0.1848,
+  "roe": 0.208,
   "roe_history": [
+   0.208,
    0.1848,
    0.198,
    0.2546,
-   0.3488,
-   0.2574
+   0.3488
   ],
-  "total_assets": 5727123000,
+  "total_assets": 6638922000,
   "total_assets_history": [
+   6638922000,
    5727123000,
    5078323000,
    3298386000,
-   2238914000,
-   2603522000
+   2238914000
   ]
  },
  {
@@ -525259,134 +525638,78 @@
   ]
  },
  {
-  "bps": 504.55,
+  "bps": 730.17,
   "bps_history": [
-   504.55,
-   404.71,
-   348.22,
-   287.47,
-   64.95
+   730.17
   ],
-  "cash": 265969000,
+  "cash": 546571000,
   "cash_history": [
-   265969000,
-   346864000,
-   673149000,
-   320126000,
-   1881724000
+   546571000
   ],
   "code": "9941",
-  "doc_id": "S100XD30",
-  "employees": 31,
+  "doc_id": "S100ZPV5",
+  "employees": 29,
   "employees_history": [
-   31,
-   31,
-   30,
-   29,
-   28
+   29
   ],
-  "eps": 76.93,
+  "eps": 93.26,
   "eps_history": [
-   76.93,
-   84.2,
-   60.23,
-   81.75,
-   84.08
+   93.26
   ],
-  "equity": 993082000,
+  "equity": 1856274000,
   "equity_history": [
-   993082000,
-   802656000,
-   688049000,
-   564699000,
-   103906000
+   1856274000
   ],
-  "equity_ratio": 0.116,
+  "equity_ratio": 0.183,
   "equity_ratio_history": [
-   0.116,
-   0.097,
-   0.087,
-   0.067,
-   0.013
+   0.183
   ],
   "fiscal_year_end": "9月30日",
-  "free_cash_flow": -565747000,
+  "free_cash_flow": 117252000,
   "industry": "卸売業",
-  "investing_cf": -5618000,
+  "investing_cf": 198351000,
   "investing_cf_history": [
-   -5618000,
-   -20233000,
-   -71415000,
-   -5772000,
-   6072000
+   198351000
   ],
   "name": "太洋物産株式会社",
   "name_en": "TAIYO BUSSAN KAISHA,LTD.",
-  "net_income": 148725000,
-  "net_income_growth": -0.0865,
+  "net_income": 192410000,
+  "net_income_growth": null,
   "net_income_history": [
-   148725000,
-   162799000,
-   116459000,
-   133020000,
-   113374000
+   192410000
   ],
-  "net_margin": 0.0076,
-  "operating_cf": -560129000,
+  "net_margin": 0.0092,
+  "operating_cf": -81099000,
   "operating_cf_history": [
-   -560129000,
-   51456000,
-   602773000,
-   -1677019000,
-   648187000
+   -81099000
   ],
-  "operating_income": 247366000,
+  "operating_income": 330705000,
   "operating_income_history": [
-   247366000,
-   266377000
+   330705000
   ],
-  "operating_margin": 0.0126,
-  "ordinary_income": 173774000,
+  "operating_margin": 0.0157,
+  "ordinary_income": 232001000,
   "ordinary_income_history": [
-   173774000,
-   202372000,
-   131738000,
-   173104000,
-   171668000
+   232001000
   ],
-  "pe_at_fy_end": 10.13,
+  "pe_at_fy_end": 11.69,
   "pe_at_fy_end_history": [
-   10.13,
-   10.79,
-   15.27,
-   11.15,
-   15.01
+   11.69
   ],
-  "period_end": "2025-09-30",
-  "revenue": 19662137000,
-  "revenue_cagr_4y": 0.046,
-  "revenue_growth": 0.0482,
+  "period_end": "2026-09-30",
+  "revenue": 21008489000,
+  "revenue_cagr_4y": null,
+  "revenue_growth": null,
   "revenue_history": [
-   19662137000,
-   18758310000,
-   20023828000,
-   21045811000,
-   16423660000
+   21008489000
   ],
-  "roe": 0.1692,
+  "roe": 0.1074,
   "roe_history": [
-   0.1692,
-   0.2236,
-   0.186,
-   0.398
+   0.1074
   ],
-  "total_assets": 8363894000,
+  "total_assets": 9736852000,
   "total_assets_history": [
-   8363894000,
-   7990825000,
-   7668693000,
-   8235813000,
-   7587845000
+   9736852000
   ]
  },
  {

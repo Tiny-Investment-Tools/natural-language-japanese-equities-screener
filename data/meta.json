@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-23T04:59+09:00",
+ "built_at": "2026-12-24T04:40+09:00",
  "companies": 3817,
- "companies_with_fundamentals": 3775,
+ "companies_with_fundamentals": 3777,
  "credit_en": "Source: EDINET (Financial Services Agency of Japan), PDL1.0. Processed by Tiny Investment Tools; derived fields are our own calculations.",
  "credit_ja": "出典：EDINET（金融庁）、PDL1.0。Tiny Investment Toolsが加工して作成。",
  "field_coverage": {
@@ -18,9 +18,9 @@
   "operating_income": 3597,
   "ordinary_income": 3421,
   "payout_ratio": 2970,
-  "pe_at_fy_end": 3316,
+  "pe_at_fy_end": 3317,
   "revenue": 3702,
-  "roe": 3520,
+  "roe": 3521,
   "total_assets": 3717
  },
  "licence": "Public Data License 1.0 (PDL1.0)",
