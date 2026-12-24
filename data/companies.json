@@ -22409,6 +22409,15 @@
   "name": "シスメックス株式会社",
   "name_en": "SYSMEX CORPORATION"
  },
+ "686A": {
+  "code": "686A",
+  "consolidated": true,
+  "edinet_code": "E42390",
+  "fiscal_year_end": "3月末日",
+  "industry": "卸売業",
+  "name": "株式会社ＩＧホールディングス",
+  "name_en": ""
+ },
  "6870": {
   "code": "6870",
   "consolidated": true,
@@ -31444,15 +31453,6 @@
   "industry": "サービス業",
   "name": "株式会社リベロ",
   "name_en": "Livero Inc."
- },
- "9246": {
-  "code": "9246",
-  "consolidated": true,
-  "edinet_code": "E36896",
-  "fiscal_year_end": "12月末日",
-  "industry": "サービス業",
-  "name": "株式会社プロジェクトホールディングス",
-  "name_en": "ProjectHoldings,Inc."
  },
  "9247": {
   "code": "9247",
