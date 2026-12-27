@@ -2,8 +2,8 @@
 
 Screen every company listed in Japan by typing what you want, e.g.
 "profitable machinery makers with ROE over 12% and growing revenue".
-Part of the Tiny Investment Tools 365-day challenge. It will live at
-`/japanese-stock-screener` on tinyinvestmenttools.xyz.
+Part of [Tiny Investment Tools](https://tinyinvestmenttools.xyz/). Live at
+<https://tinyinvestmenttools.xyz/tools/japanese-stock-screener/>.
 
 Read [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for where every number comes
 from, how fresh it is and what we're allowed to show.
